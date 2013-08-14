@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "787b4c60_25fa58f5",
+        "filename": "common/lombok-ast/lombok-ast-0.2.1.pom",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1004689
+      },
+      "writtenOn": "2013-08-14T17:38:39Z",
+      "side": 1,
+      "message": "Change to \"lombok.ast\". (The lombok project is different; that\u0027s the annotation processor which lets you put @Property on an int to have getters and setters generated in the class etc.).  Lombok.ast is a subproject which they use as part of lombok for the ast analysis part.",
+      "revId": "60167838ebde73e68da1c8991e8463355fc249e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
