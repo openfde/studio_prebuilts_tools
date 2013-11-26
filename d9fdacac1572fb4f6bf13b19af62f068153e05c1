@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bea77522_9119aad4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2013-11-26T02:11:33Z",
+      "side": 1,
+      "message": "Not sure if this should be just in common/builder-model, or if it should be inside a m2repository.",
+      "revId": "d9fdacac1572fb4f6bf13b19af62f068153e05c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "deaa69eb_c896e278",
+        "filename": "common/builder-model/PREBUILT",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2013-11-26T02:11:33Z",
+      "side": 1,
+      "message": "Do you want to specify a branch \u0026 SHA as well?",
+      "revId": "d9fdacac1572fb4f6bf13b19af62f068153e05c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
