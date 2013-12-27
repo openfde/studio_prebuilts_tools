@@ -16,32 +16,56 @@ which basically adds an extra field to the nodes to track
 the original source AST node. The lombok-ast-0.2.1-src.zip
 includes these diffs.
 
-NOTE 2: Lombok.AST was combined with Guava 13.0.1 to match
+NOTE 2: Lombok.AST was combined with Guava 15.0 to match
 what is used in the rest of the tools, and Guava was also
 removed from the lombok binary (which by default jarjar's it
 into the lombok.jar), since it will always be used in a
 context where Guava is already ready, so no point in bundling
-a private copy.
+a private copy. Ditto for the parboiled library, and the
+cmdreader library; neither are used by lint, so don't prebake
+them into the lombok.ast.jar:
+
+NOTE 3: Our Lombok 0.2.1 contained a local diff which caused
+an in the ECJ converter. We revert that (now that we depend
+on the ECJ converter), and bump the version number to 0.2.2.
 
 diff --git a/build.xml b/build.xml
-index 3575ecf..11570d0 100644
+index 93f759f..9379535 100644
 --- a/build.xml
 +++ b/build.xml
-@@ -231,6 +231,7 @@
+@@ -233,6 +233,9 @@
                 <unjar dest="build/lombok.ast">
                         <path refid="runtime.path" />
                 </unjar>
 +                <delete dir="build/lombok.ast/com/google" />
++                <delete dir="build/lombok.ast/org/parboiled" />
++                <delete dir="build/lombok.ast/com/zwitserloot" />
         </target>
 
         <target name="dist" depends="compile, version, unpackLibs" description="Creates distributable.">
-@@ -240,7 +241,9 @@
+@@ -242,9 +245,12 @@
                         <fileset dir="build/lombok.ast" />
                         <fileset dir="." includes="LICENSE" />
                         <fileset dir="." includes="AUTHORS" />
 +<!--
                         <rule pattern="com.google.common.**" result="lombok.ast.libs.com.google.common.@1" />
-+-->
                         <rule pattern="org.parboiled.**" result="lombok.ast.libs.org.parboiled.@1" />
-                        <rule pattern="com.zwitserloot.cmdreader.**" result="lombok.ast.libs.com.zwitserloot.cmdreader.@1
+                        <rule pattern="com.zwitserloot.cmdreader.**" result="lombok.ast.libs.com.zwitserloot.cmdreader.@1" />
++-->
                         <manifest>
+                                <attribute name="Main-Class" value="lombok.ast.app.Main" />
+                                <attribute name="Lombok-Ast-Version" value="${lombok.ast.version}" />
+diff --git a/src/main/lombok/ast/Version.java b/src/main/lombok/ast/Version.java
+index e188bd3..88f51c0 100644
+--- a/src/main/lombok/ast/Version.java
++++ b/src/main/lombok/ast/Version.java
+@@ -28,7 +28,7 @@ public class Version {
+        // ** CAREFUL ** - this class must always compile with 0 dependencies (it must not refer to any other sources or libraries).
+        // Note: In 'X.Y.Z', if Z is odd, its a snapshot build built from the repository, so many different 0.10.3 versions can exist, for example.
+        // Official builds always end in an even number.
+-       private static final String VERSION = "0.2.1";
++       private static final String VERSION = "0.2.2";
+
+        private Version() {
+                //Prevent instantiation
+
