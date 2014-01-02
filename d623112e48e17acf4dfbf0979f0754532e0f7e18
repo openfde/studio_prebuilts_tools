@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d243da3_565c943c",
+        "filename": "common/lombok-ast/lombok-ast-0.2.2-patch.diff",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1004689
+      },
+      "writtenOn": "2014-01-02T23:59:02Z",
+      "side": 1,
+      "message": "Note that these tabs and trailing spaces are intentional; the rest of the Lombok codebase uses tabs for indentation, and uses trailing spaces for all blank lines between indented sections.",
+      "revId": "d623112e48e17acf4dfbf0979f0754532e0f7e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
