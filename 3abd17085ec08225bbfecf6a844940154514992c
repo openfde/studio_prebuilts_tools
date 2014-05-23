@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df7c30a6_bb1e4fbf",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2014-05-23T15:30:27Z",
+      "side": 1,
+      "message": "Could you add instructions on how someone else may recreate this folder? Either a script, or the exact set of steps that were used to create this jar would work.",
+      "range": {
+        "startLine": 2,
+        "startChar": 12,
+        "endLine": 2,
+        "endChar": 22
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff7f3495_cab9f364",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2014-05-23T15:30:27Z",
+      "side": 1,
+      "message": "I see that this is an -rc, is there a reason to not pick the last stable release?",
+      "range": {
+        "startLine": 10,
+        "startChar": 25,
+        "endLine": 10,
+        "endChar": 27
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff965405_2ae65450",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2014-05-23T15:30:27Z",
+      "side": 1,
+      "message": "Could you add another file \"NOTICE\" that contains all the licenses together in 1 file?",
+      "range": {
+        "startLine": 55,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 9
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
