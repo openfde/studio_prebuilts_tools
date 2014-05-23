@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bf04dc02_90a0e498",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-05-23T16:44:03Z",
+      "side": 1,
+      "message": "added HOWTO.txt",
+      "parentUuid": "df7c30a6_bb1e4fbf",
+      "range": {
+        "startLine": 2,
+        "startChar": 12,
+        "endLine": 2,
+        "endChar": 22
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff7f3495_cab9f364",
         "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "bf793cb7_b4d660ce",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-05-23T16:44:03Z",
+      "side": 1,
+      "message": "This is the latest stable release as far as I know. I don\u0027t know why they name like that. But they\u0027ve being using 1.X.0-rc for a while now.",
+      "parentUuid": "ff7f3495_cab9f364",
+      "range": {
+        "startLine": 10,
+        "startChar": 25,
+        "endLine": 10,
+        "endChar": 27
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff965405_2ae65450",
         "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
         "patchSetId": 3
@@ -59,6 +107,30 @@
       "writtenOn": "2014-05-23T15:30:27Z",
       "side": 1,
       "message": "Could you add another file \"NOTICE\" that contains all the licenses together in 1 file?",
+      "range": {
+        "startLine": 55,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 9
+      },
+      "revId": "3abd17085ec08225bbfecf6a844940154514992c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf04dc02_509a5c62",
+        "filename": "common/google-api-java-client/1.8.0-rc/README.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-05-23T16:44:03Z",
+      "side": 1,
+      "message": "Combined all the licenses into NOTICE",
+      "parentUuid": "ff965405_2ae65450",
       "range": {
         "startLine": 55,
         "startChar": 0,
