@@ -1,7 +1,12 @@
 <root>
-  <item name='com.google.common.base.Strings boolean isNullOrEmpty(java.lang.String)'>
-    <annotation name='org.jetbrains.annotations.Contract'>
-      <val val="&quot;null-&gt;true&quot;"/>
-    </annotation>
-  </item>
+    <item name='com.google.common.base.Preconditions void checkState(boolean)'>
+        <annotation name='org.jetbrains.annotations.Contract'>
+            <val val="&quot;false -&gt; fail&quot;"/>
+        </annotation>
+    </item>
+    <item name='com.google.common.base.Strings boolean isNullOrEmpty(java.lang.String)'>
+      <annotation name='org.jetbrains.annotations.Contract'>
+        <val val="&quot;null-&gt;true&quot;"/>
+      </annotation>
+    </item>
 </root>
