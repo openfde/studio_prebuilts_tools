@@ -1,10 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<metadata modelVersion="1.1.0">
+<?xml version='1.0'?>
+<metadata>
   <groupId>org.parboiled</groupId>
   <artifactId>parboiled-java</artifactId>
+  <version>1.1.6</version>
   <versioning>
-    <latest>1.1.6</latest>
     <release>1.1.6</release>
+    <latest>1.1.6</latest>
     <versions>
       <version>0.10.0</version>
       <version>0.10.1</version>
@@ -21,6 +22,6 @@
       <version>1.1.5</version>
       <version>1.1.6</version>
     </versions>
-    <lastUpdated>20130822153432</lastUpdated>
+    <lastUpdated>20130830053747</lastUpdated>
   </versioning>
 </metadata>

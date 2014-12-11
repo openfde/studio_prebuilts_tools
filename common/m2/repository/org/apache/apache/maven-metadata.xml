@@ -2,6 +2,7 @@
 <metadata>
   <groupId>org.apache</groupId>
   <artifactId>apache</artifactId>
+  <version>16</version>
   <versioning>
     <latest>16</latest>
     <release>16</release>
@@ -23,6 +24,6 @@
       <version>15</version>
       <version>16</version>
     </versions>
-    <lastUpdated>20141116205930</lastUpdated>
+    <lastUpdated>20141117200841</lastUpdated>
   </versioning>
 </metadata>

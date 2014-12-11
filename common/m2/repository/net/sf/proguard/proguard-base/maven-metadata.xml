@@ -2,6 +2,7 @@
 <metadata>
   <groupId>net.sf.proguard</groupId>
   <artifactId>proguard-base</artifactId>
+  <version>5.1</version>
   <versioning>
     <latest>5.1</latest>
     <release>5.1</release>
@@ -20,6 +21,6 @@
       <version>5.0</version>
       <version>5.1</version>
     </versions>
-    <lastUpdated>20141027203945</lastUpdated>
+    <lastUpdated>20141028194508</lastUpdated>
   </versioning>
 </metadata>

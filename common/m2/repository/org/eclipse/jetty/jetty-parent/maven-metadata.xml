@@ -2,6 +2,7 @@
 <metadata>
   <groupId>org.eclipse.jetty</groupId>
   <artifactId>jetty-parent</artifactId>
+  <version>23</version>
   <versioning>
     <latest>23</latest>
     <release>23</release>
@@ -23,6 +24,6 @@
       <version>22</version>
       <version>23</version>
     </versions>
-    <lastUpdated>20140911131422</lastUpdated>
+    <lastUpdated>20141017113856</lastUpdated>
   </versioning>
 </metadata>

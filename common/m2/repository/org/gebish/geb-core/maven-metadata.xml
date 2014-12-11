@@ -2,6 +2,7 @@
 <metadata>
   <groupId>org.gebish</groupId>
   <artifactId>geb-core</artifactId>
+  <version>0.10.0</version>
   <versioning>
     <latest>0.10.0</latest>
     <release>0.10.0</release>
@@ -14,6 +15,6 @@
       <version>0.9.3</version>
       <version>0.10.0</version>
     </versions>
-    <lastUpdated>20141021125125</lastUpdated>
+    <lastUpdated>20141021183952</lastUpdated>
   </versioning>
 </metadata>

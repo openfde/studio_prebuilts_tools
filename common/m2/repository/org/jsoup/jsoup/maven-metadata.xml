@@ -2,6 +2,7 @@
 <metadata>
   <groupId>org.jsoup</groupId>
   <artifactId>jsoup</artifactId>
+  <version>1.8.1</version>
   <versioning>
     <latest>1.8.1</latest>
     <release>1.8.1</release>
@@ -28,6 +29,6 @@
       <version>1.7.3</version>
       <version>1.8.1</version>
     </versions>
-    <lastUpdated>20140928041248</lastUpdated>
+    <lastUpdated>20140928053312</lastUpdated>
   </versioning>
 </metadata>
