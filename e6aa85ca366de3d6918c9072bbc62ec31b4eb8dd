@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ea1a95e_7c63d9af",
+        "filename": "common/spantable/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1004689
+      },
+      "writtenOn": "2015-01-06T22:27:05Z",
+      "side": 1,
+      "message": "Maybe mention which revision you forked (was it c4e5b3f67595?), and \"with our modifications\" is a bit vague; maybe mention what they are?",
+      "revId": "e6aa85ca366de3d6918c9072bbc62ec31b4eb8dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
