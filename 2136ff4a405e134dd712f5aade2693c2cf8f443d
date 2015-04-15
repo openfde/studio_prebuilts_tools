@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "907ac6a8_fe0eeee8",
+        "filename": "common/m2/repository/com/android/tools/jack/jack-api/0.1/jack-api-0.1.pom",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2015-04-15T21:21:40Z",
+      "side": 1,
+      "message": "we should manually edit this to have more description and (more importantly) the license.",
+      "range": {
+        "startLine": 8,
+        "startChar": 14,
+        "endLine": 8,
+        "endChar": 55
+      },
+      "revId": "2136ff4a405e134dd712f5aade2693c2cf8f443d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
