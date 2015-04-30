@@ -2,6 +2,7 @@
 <metadata>
   <groupId>org.jacoco</groupId>
   <artifactId>org.jacoco.build</artifactId>
+  <version>0.7.4.201502262128</version>
   <versioning>
     <latest>0.7.4.201502262128</latest>
     <release>0.7.4.201502262128</release>
@@ -26,6 +27,6 @@
       <version>0.7.3.201502191951</version>
       <version>0.7.4.201502262128</version>
     </versions>
-    <lastUpdated>20150227135725</lastUpdated>
+    <lastUpdated>20150228012543</lastUpdated>
   </versioning>
 </metadata>
