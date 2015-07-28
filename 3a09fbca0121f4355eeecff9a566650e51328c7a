@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d4162d7_a28f8084",
+        "filename": "common/m2/repository/tightvnc/NOTICE",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2015-07-28T00:20:10Z",
+      "side": 1,
+      "message": "I don\u0027t think this content makes sense in this context. Is there nothing in the contract about what should be distributed with the jar?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 76
+      },
+      "revId": "3a09fbca0121f4355eeecff9a566650e51328c7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
