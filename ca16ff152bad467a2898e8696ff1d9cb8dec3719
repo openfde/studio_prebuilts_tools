@@ -16,6 +16,24 @@
       "revId": "ca16ff152bad467a2898e8696ff1d9cb8dec3719",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b2b4765_9366927f",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1072728
+      },
+      "writtenOn": "2017-05-26T17:07:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04346e4b_f81d9d6b",
+      "revId": "ca16ff152bad467a2898e8696ff1d9cb8dec3719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
