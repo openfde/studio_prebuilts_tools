@@ -15,6 +15,9 @@
 #
 LOCAL_PATH := $(my-dir)
 
+include prebuilts/tools/common/google-api-java-client/1.20.0/Android.mk
+
 include $(call first-makefiles-under, \
 		$(LOCAL_PATH)/common \
 		$(LOCAL_PATH)/$(HOST_PREBUILT_TAG)) \
+
