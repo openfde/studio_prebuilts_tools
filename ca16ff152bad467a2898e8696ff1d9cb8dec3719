@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04346e4b_f81d9d6b",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-05-26T16:16:40Z",
+      "side": 1,
+      "message": "This should be unnecessary, it should be found by the first-makefiles-under below.",
+      "revId": "ca16ff152bad467a2898e8696ff1d9cb8dec3719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
