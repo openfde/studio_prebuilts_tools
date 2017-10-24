@@ -1,0 +1,9 @@
+Code-Review+2: Aurimas Liutikas <aurimas@google.com>
+Verified+1: Colin Cross <ccross@android.com>
+Autosubmit+1: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 24 Oct 2017 00:24:29 +0000
+Reviewed-on: https://android-review.googlesource.com/514955
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
