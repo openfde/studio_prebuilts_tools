@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Armand Navabi <navabi@google.com>
+Verified+1: Esteban de la Canal <estebandlc@google.com>
+Submitted-by: Esteban de la Canal <estebandlc@google.com>
+Submitted-at: Sat, 02 Dec 2017 01:34:01 +0000
+Reviewed-on: https://android-review.googlesource.com/554189
+Project: platform/prebuilts/tools
+Branch: refs/heads/studio-master-dev
