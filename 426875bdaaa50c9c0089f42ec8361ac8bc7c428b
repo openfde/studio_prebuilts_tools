@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b8d206f9_05821cad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1104568
+      },
+      "writtenOn": "2018-10-08T21:47:05Z",
+      "side": 1,
+      "message": "what is a JNA prebuilt for and why do we need this? could you provide some context in the commit message for future reference?",
+      "revId": "426875bdaaa50c9c0089f42ec8361ac8bc7c428b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
