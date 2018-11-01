@@ -16,6 +16,24 @@
       "revId": "426875bdaaa50c9c0089f42ec8361ac8bc7c428b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41ab2f08_19f2d9f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1366077
+      },
+      "writtenOn": "2018-11-01T17:27:23Z",
+      "side": 1,
+      "message": "Added bug reference",
+      "parentUuid": "b8d206f9_05821cad",
+      "revId": "426875bdaaa50c9c0089f42ec8361ac8bc7c428b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
