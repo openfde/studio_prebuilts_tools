@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "141e7fff_7d6fbcf0",
+        "filename": "common/kxml2-tools/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-01-05T01:02:58Z",
+      "side": 1,
+      "message": "This used to be called kxml2-tools. kxml2-2.3.0 is already defined in prebuilts/misc/common/kxml2/Android.bp (why do we have two??)",
+      "range": {
+        "startLine": 16,
+        "startChar": 11,
+        "endLine": 16,
+        "endChar": 22
+      },
+      "revId": "ef92ca2387ef380756ae9a2233226873c367daee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
