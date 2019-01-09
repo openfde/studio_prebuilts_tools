@@ -67,6 +67,8 @@ create a build.xml
         <taskdef name="jarjar" classname="com.tonicsystems.jarjar.JarJarTask" classpath="lib/jarjar-1.4.jar"/>
         <jarjar jarfile="dist/google-api-java-client-min-repackaged-1.23.0.jar">
             <zipgroupfileset dir="jars" includes="*.jar"/>
+            <!-- exclude the guava repackaged in google-http-client-1.23.0.jar -->
+            <zap pattern="com.google.api.client.repackaged.com.google.common.**" />
             <rule pattern="org.apache.**" result="com.google.api.client.repackaged.@0"/>
             <rule pattern="com.google.gson.**" result="com.google.api.client.repackaged.@0"/>
             <rule pattern="com.google.common.**" result="com.google.api.client.repackaged.@0"/>
