@@ -192,3 +192,206 @@ java_import {
         "repository/com/squareup/javawriter/2.1.1/javawriter-2.1.1.jar",
     ],
 }
+
+java_import {
+    name: "guava-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/guava/guava/23.0/guava-23.0.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "error-prone-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/errorprone/error_prone_annotations/2.0.18/error_prone_annotations-2.0.18.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "dagger2-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/dagger/dagger/2.7/dagger-2.7.jar"],
+    host_supported: true,
+}
+
+java_import { // TODO: prehaps it's java_import_host?
+    name: "dagger2-compiler-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/dagger/dagger-compiler/2.7/dagger-compiler-2.7.jar"],
+    host_supported: true,
+}
+
+java_import_host {
+    name: "dagger2-producers-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/dagger/dagger-producers/2.7/dagger-producers-2.7.jar"],
+}
+
+java_import {
+    name: "auto-service-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/auto/service/auto-service/1.0-rc2/auto-service-1.0-rc2.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "auto-common-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/auto/auto-common/0.9/auto-common-0.9.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "javax.annotation-api-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "ShortcutBadger-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/me/leolin/ShortcutBadger/1.1.13/ShortcutBadger-1.1.13.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "javax.inject-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/javax/inject/javax.inject/1/javax.inject-1.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "commons-io-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/commons-io/commons-io/2.4/commons-io-2.4.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "mime4j-core-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/org/apache/james/apache-mime4j-core/0.7.2/apache-mime4j-core-0.7.2.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "mime4j-dom-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/org/apache/james/apache-mime4j-dom/0.7.2/apache-mime4j-dom-0.7.2.jar"],
+    // TODO: host_supported: true,
+}
+
+/* grpc-java-core-1.0.3
+java_import {
+    name: "grpc-core"dialer-grpc-core-target",
+    installable: false,
+    sdk_version: "current",
+    jars: ["../../../prebuilts/tools/common/m2/repository/io/grpc/grpc-core/1.0.3/grpc-core-1.0.3.jar"],
+
+}
+*/
+
+java_import {
+    name: "grpc-okhttp-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-okhttp/1.0.3/grpc-okhttp-1.0.3.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "grpc-protobuf-lite-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-protobuf-lite/1.0.3/grpc-protobuf-lite-1.0.3.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "grpc-stub-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-stub/1.0.3/grpc-stub-1.0.3.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "grpc-all-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-all/1.0.3/grpc-all-1.0.3.jar"],
+    // TODO:host_supported: true,
+}
+
+java_import {
+    name: "grpc-context-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-context/1.0.3/grpc-context-1.0.3.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "grpc-core-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/io/grpc/grpc-core/1.0.3/grpc-core-1.0.3.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "auto-value-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/auto/value/auto-value/1.5.2/auto-value-1.5.2.jar"],
+    host_supported: true,
+
+}
+
+java_import {
+    name: "okhttp-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/squareup/okhttp/okhttp/2.7.4/okhttp-2.7.4.jar"],
+    // TODO: host_supported: true,
+
+}
+
+java_import {
+    name: "okio-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/squareup/okio/okio/1.9.0/okio-1.9.0.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "j2objc-annotations-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar"],
+    // TODO: host_supported: true,
+}
+
+java_import {
+    name: "animal-sniffer-annotations-prebuilt-jar",
+    installable: false,
+    sdk_version: "current",
+    jars: ["repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar"],
+    // TODO: host_supported: true,
+}

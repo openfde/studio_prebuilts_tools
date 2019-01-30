@@ -18,3 +18,9 @@ java_import_host {
     name: "grpc-java-core-1.0.1",
     jars: ["1.0.1/grpc-core-1.0.1.jar"],
 }
+
+java_import_host {
+    name: "grpc-java-core-1.0.3",
+    jars: ["1.0.3/grpc-core-1.0.3.jar"],
+    installable: false,
+}
