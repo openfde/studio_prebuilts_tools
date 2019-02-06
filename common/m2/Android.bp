@@ -70,6 +70,30 @@ java_import {
   host_supported: true,
 }
 
+java_import {
+    name: "checkerframework-checker-qual-prebuilt-jar",
+    jars: ["repository/org/checkerframework/checker-qual/2.0.0/checker-qual-2.0.0.jar"],
+    host_supported: true
+}
+
+java_import {
+    name: "j2obj-annotation-prebuilt-jar",
+    jars: ["repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar"],
+    host_supported: true
+}
+
+java_import {
+    name: "animal-sniffer-annotation-prebuilt-jar",
+    jars: ["repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar"],
+    host_supported: true
+}
+
+java_import {
+    name: "assertj-core-prebuilt-jar",
+    jars: ["repository/org/assertj/assertj-core/3.8.0/assertj-core-3.8.0.jar"],
+    host_supported: true
+}
+
 // These versions differ. Consider updating and unifying.
 
 java_import_host {
@@ -192,3 +216,4 @@ java_import {
         "repository/com/squareup/javawriter/2.1.1/javawriter-2.1.1.jar",
     ],
 }
+
