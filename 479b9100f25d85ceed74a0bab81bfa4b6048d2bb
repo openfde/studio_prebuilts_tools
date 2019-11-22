@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6bf761e_a40e47ff",
+        "filename": "common/m2/repository/org/apache/ant/ant-launcher/1.8.0/ant-launcher-1.8.0-sources.jar",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078623
+      },
+      "writtenOn": "2019-11-22T19:11:11Z",
+      "side": 1,
+      "message": "It\u0027s strange this is zero bytes …",
+      "revId": "479b9100f25d85ceed74a0bab81bfa4b6048d2bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2312f41c_8a21c544",
+        "filename": "common/m2/repository/org/apache/ant/ant-launcher/1.8.0/ant-launcher-1.8.0-sources.jar.md5",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078623
+      },
+      "writtenOn": "2019-11-22T19:11:11Z",
+      "side": 1,
+      "message": "… and this too is zero bytes.",
+      "revId": "479b9100f25d85ceed74a0bab81bfa4b6048d2bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
