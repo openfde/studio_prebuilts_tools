@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47fc6937_eddad371",
+        "filename": "linux-x86_64/perfetto/configs/long_trace_config.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1131148
+      },
+      "writtenOn": "2019-12-12T00:05:14Z",
+      "side": 1,
+      "message": "uber-nit",
+      "range": {
+        "startLine": 6,
+        "startChar": 1,
+        "endLine": 6,
+        "endChar": 2
+      },
+      "revId": "c9096156dbce7f029bab156ec8d1f4f523ad100e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ae0a539_e1c710c0",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_detailed.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1131148
+      },
+      "writtenOn": "2019-12-12T00:05:14Z",
+      "side": 1,
+      "message": "uber-nit",
+      "range": {
+        "startLine": 6,
+        "startChar": 1,
+        "endLine": 6,
+        "endChar": 2
+      },
+      "revId": "c9096156dbce7f029bab156ec8d1f4f523ad100e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
