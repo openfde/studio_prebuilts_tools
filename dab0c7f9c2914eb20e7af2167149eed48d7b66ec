@@ -22,6 +22,30 @@
       "revId": "dab0c7f9c2914eb20e7af2167149eed48d7b66ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef16b7b7_b2abc3e8",
+        "filename": "linux-x86_64/perfetto/configs/long_trace_config.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2019-12-12T16:30:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00654701_8eefc841",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 76
+      },
+      "revId": "dab0c7f9c2914eb20e7af2167149eed48d7b66ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
