@@ -15,6 +15,6 @@
 //
 
 java_import_host {
-    name: "google-api-services-storage",
+    name: "google-api-services-storage-old",
     jars: ["google-api-services-storage-v1-rev114-1.23.0.jar"],
 }
