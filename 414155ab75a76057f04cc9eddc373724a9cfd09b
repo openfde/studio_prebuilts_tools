@@ -16,6 +16,24 @@
       "revId": "414155ab75a76057f04cc9eddc373724a9cfd09b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bf502e7_3b6be5d0",
+        "filename": "common/google-api-services-storage/1.23.0/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1121894
+      },
+      "writtenOn": "2020-01-23T19:10:01Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "2c013c28_a2ecf0b2",
+      "revId": "414155ab75a76057f04cc9eddc373724a9cfd09b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
