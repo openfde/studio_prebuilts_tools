@@ -1,0 +1,7 @@
+Presubmit-Ready+1: Lalit Maganti <lalitm@google.com>
+Code-Review+2: Ioannis Ilkos <ilkos@google.com>
+Submitted-by: Lalit Maganti <lalitm@google.com>
+Submitted-at: Thu, 27 Feb 2020 15:36:45 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1246106
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
