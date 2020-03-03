@@ -1,0 +1,7 @@
+Code-Review+2: Ioannis Ilkos <ilkos@google.com>
+Presubmit-Ready+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Lalit Maganti <lalitm@google.com>
+Submitted-at: Tue, 03 Mar 2020 16:10:13 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1248141
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
