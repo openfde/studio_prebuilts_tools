@@ -1,0 +1,7 @@
+Presubmit-Ready+1: Lalit Maganti <lalitm@google.com>
+Code-Review+2: Edgar Arriaga <edgararriaga@google.com>
+Submitted-by: Lalit Maganti <lalitm@google.com>
+Submitted-at: Thu, 12 Mar 2020 17:37:12 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1256753
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
