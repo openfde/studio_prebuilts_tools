@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a937739c_87877aae",
+        "filename": "linux-x86_64/perfetto/configs/trace_config.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2020-03-19T09:45:54Z",
+      "side": 1,
+      "message": "Does any test use this config or is it time to remove it? As far as I remember, we were either using long or detailed across tests? (If no tests are using it I\u0027ll also remove it from the google3 tree)",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 0
+      },
+      "revId": "dced8e46d891ffdf7cc5398c8451f9d0cae4b8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
