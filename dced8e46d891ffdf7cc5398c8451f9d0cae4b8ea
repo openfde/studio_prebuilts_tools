@@ -46,6 +46,30 @@
       "revId": "dced8e46d891ffdf7cc5398c8451f9d0cae4b8ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a31a2e3d_9b33baf1",
+        "filename": "linux-x86_64/perfetto/configs/trace_config.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2020-03-19T16:02:48Z",
+      "side": 1,
+      "message": "Thank you!",
+      "parentUuid": "144c9bc8_9c2f4b5f",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 0
+      },
+      "revId": "dced8e46d891ffdf7cc5398c8451f9d0cae4b8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
