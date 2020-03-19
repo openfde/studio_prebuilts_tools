@@ -22,6 +22,30 @@
       "revId": "dced8e46d891ffdf7cc5398c8451f9d0cae4b8ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "144c9bc8_9c2f4b5f",
+        "filename": "linux-x86_64/perfetto/configs/trace_config.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2020-03-19T15:50:36Z",
+      "side": 1,
+      "message": "Yes it is used by camera team.\n\nAlso I think it is good to have one standard config which is not changing.\n\nFor example detailed and long config are changing based on the need MPTS and microbenchmark needs and other test cases should not get impacted because increase in trace categories or more logging.\n\nIf there is anything specific that team wants then they will be creating their own trace config.",
+      "parentUuid": "a937739c_87877aae",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 0
+      },
+      "revId": "dced8e46d891ffdf7cc5398c8451f9d0cae4b8ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
