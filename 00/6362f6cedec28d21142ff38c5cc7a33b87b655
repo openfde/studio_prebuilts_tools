@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+2: Gopinath Elanchezhian <gelanchezhian@google.com>
+Submitted-by: Lalit Maganti <lalitm@google.com>
+Submitted-at: Mon, 18 May 2020 10:35:10 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1312713
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
