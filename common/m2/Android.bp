@@ -369,4 +369,9 @@ java_import_host {
     ],
 }
 
+java_import_host {
+    name: "jsr250-prebuilt-host-jar",
+    jars: ["repository/javax/annotation/jsr250-api/1.0/jsr250-api-1.0.jar"],
+}
+
 build = ["robolectric.bp"]
