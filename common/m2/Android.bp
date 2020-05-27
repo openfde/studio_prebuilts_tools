@@ -374,4 +374,14 @@ java_import_host {
     jars: ["repository/javax/annotation/jsr250-api/1.0/jsr250-api-1.0.jar"],
 }
 
+java_import_host {
+    name: "opencensus-api-prebuilt-host-jar",
+    jars: ["repository/io/opencensus/opencensus-api/0.18.0/opencensus-api-0.18.0.jar"],
+}
+
+java_import_host {
+    name: "opencensus-contrib-grpc-metrics-prebuilt-host-jar",
+    jars: ["repository/io/opencensus/opencensus-contrib-grpc-metrics/0.18.0/opencensus-contrib-grpc-metrics-0.18.0.jar"],
+}
+
 build = ["robolectric.bp"]
