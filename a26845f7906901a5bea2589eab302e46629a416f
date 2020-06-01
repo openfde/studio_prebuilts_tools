@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "44cb59f0_e81866d4",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_app_launch.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2020-06-01T18:37:54Z",
+      "side": 1,
+      "message": "Oh I just realised I forgot to port it into the aosp branch (only did https://googleplex-android-review.git.corp.google.com/c/platform/prebuilts/tools/+/11366959)\n\nIf you can do the change while you\u0027re at it it would be great, but if not that\u0027s ok too (I will +2 anyway)",
+      "parentUuid": "790737e3_7ad94e3a",
+      "range": {
+        "startLine": 67,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 36
+      },
+      "revId": "a26845f7906901a5bea2589eab302e46629a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0f3f3bba_66ea87c5",
         "filename": "linux-x86_64/perfetto/configs/trace_config_app_launch.textproto",
         "patchSetId": 1
@@ -140,6 +164,30 @@
       "revId": "a26845f7906901a5bea2589eab302e46629a416f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "026ad029_99edb5ed",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_app_launch.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2020-06-01T18:37:54Z",
+      "side": 1,
+      "message": "no, let\u0027s leave it as is in this case",
+      "parentUuid": "a7537693_d4d658a1",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 14
+      },
+      "revId": "a26845f7906901a5bea2589eab302e46629a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
