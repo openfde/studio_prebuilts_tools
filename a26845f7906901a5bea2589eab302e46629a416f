@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "a23d8e06_904dfaa8",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_app_launch.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1558410
+      },
+      "writtenOn": "2020-06-01T21:00:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "44cb59f0_e81866d4",
+      "range": {
+        "startLine": 67,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 36
+      },
+      "revId": "a26845f7906901a5bea2589eab302e46629a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0f3f3bba_66ea87c5",
         "filename": "linux-x86_64/perfetto/configs/trace_config_app_launch.textproto",
         "patchSetId": 1
