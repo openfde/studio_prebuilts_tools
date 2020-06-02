@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45374448_6422baf1",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-06-02T05:01:51Z",
+      "side": 1,
+      "message": "I\u0027ve used a trick to avoid importing these annotations in other external projects, see https://cs.android.com/android/platform/superproject/+/master:external/guava/android-annotation-stubs/gen_annotations.sh.  This generates some local stub annotation sources for annotations that we don\u0027t care about.",
+      "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
