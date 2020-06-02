@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f00fbe0e_fb0406d7",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-06-02T04:59:19Z",
+      "side": 1,
+      "message": "Other users of this annotation use repository/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar",
+      "revId": "f1dabe86ecc1c4035fbadde86b7d24efa945f3f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
