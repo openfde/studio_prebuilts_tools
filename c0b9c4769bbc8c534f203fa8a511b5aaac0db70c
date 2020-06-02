@@ -16,6 +16,24 @@
       "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d5274b8_12b0e136",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-06-02T05:47:06Z",
+      "side": 1,
+      "message": "Yeah I\u0027ve seen that in several places. Not sure why we would do it here however seeing that we already have the real thing in the repo.\n\nLet me know if you feel strongly about it and I\u0027ll take a shot at it.",
+      "parentUuid": "45374448_6422baf1",
+      "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
