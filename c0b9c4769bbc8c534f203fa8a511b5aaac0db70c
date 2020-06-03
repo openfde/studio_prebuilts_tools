@@ -70,6 +70,24 @@
       "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d2b17ab_7a21bf1f",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-06-03T05:57:57Z",
+      "side": 1,
+      "message": "Done. It\u0027s part of aog/1320727. PTAL at my previous comment and let me know if I should abandon this.",
+      "parentUuid": "a52fd493_7163d039",
+      "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
