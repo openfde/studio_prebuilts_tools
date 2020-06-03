@@ -34,6 +34,24 @@
       "revId": "f1dabe86ecc1c4035fbadde86b7d24efa945f3f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a534d2f_d292d417",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-06-03T04:41:52Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "63fcd283_df972f97",
+      "revId": "f1dabe86ecc1c4035fbadde86b7d24efa945f3f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
