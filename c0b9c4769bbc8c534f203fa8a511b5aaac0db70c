@@ -34,6 +34,24 @@
       "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e229694_6fe9ed22",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-06-03T01:40:57Z",
+      "side": 1,
+      "message": "I\u0027d prefer the stub annotation, we would like to minimize the propagation of jars from this repository since they generally don\u0027t meet the go/android3p requirements.",
+      "parentUuid": "3d5274b8_12b0e136",
+      "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
