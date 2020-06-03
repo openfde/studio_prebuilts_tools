@@ -52,6 +52,24 @@
       "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a52fd493_7163d039",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-06-03T04:53:46Z",
+      "side": 1,
+      "message": "Ok, I\u0027m on but I\u0027m not sure I understand since the gradle build uses it anyway. Also, it\u0027s a compile-time IIUC.",
+      "parentUuid": "4e229694_6fe9ed22",
+      "revId": "c0b9c4769bbc8c534f203fa8a511b5aaac0db70c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
