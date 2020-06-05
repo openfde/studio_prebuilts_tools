@@ -1,0 +1,8 @@
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Hadrien Zalek <hzalek@google.com>
+Submitted-at: Fri, 05 Jun 2020 15:13:50 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1323020
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
