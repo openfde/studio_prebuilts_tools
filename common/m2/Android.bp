@@ -245,6 +245,16 @@ java_import {
 }
 
 java_import_host {
+    name: "okhttp-2.5.0",
+    jars: ["repository/com/squareup/okhttp/okhttp/2.5.0/okhttp-2.5.0.jar"],
+}
+
+java_import_host {
+    name: "okio-1.9.0",
+    jars: ["repository/com/squareup/okio/okio/1.9.0/okio-1.9.0.jar"],
+}
+
+java_import_host {
     name: "dagger2-compiler-2.19-import",
     jars: [
         "repository/com/google/dagger/dagger-compiler/2.19/dagger-compiler-2.19.jar",
