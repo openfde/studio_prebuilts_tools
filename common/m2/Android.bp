@@ -308,6 +308,16 @@ java_import_host {
     jars: ["repository/com/google/api/grpc/proto-google-common-protos/1.14.0/proto-google-common-protos-1.14.0.jar"],
 }
 
+java_import_host {
+    name: "okhttp-2.5.0",
+    jars: ["repository/com/squareup/okhttp/okhttp/2.5.0/okhttp-2.5.0.jar"],
+}
+
+java_import_host {
+    name: "okio-1.9.0",
+    jars: ["repository/com/squareup/okio/okio/1.9.0/okio-1.9.0.jar"],
+}
+
 java_import {
     name: "commons-codec",
     jars: ["repository/commons-codec/commons-codec/1.10/commons-codec-1.10.jar"],
