@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "496d6a1c_b24b6552",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-06-22T17:58:22Z",
+      "side": 1,
+      "message": "We have external/okhttp, is that not sufficient here?",
+      "revId": "cfd191ebafb124e70cf4c9002da864c9ed0b85a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
