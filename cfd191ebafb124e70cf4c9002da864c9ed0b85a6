@@ -16,6 +16,24 @@
       "revId": "cfd191ebafb124e70cf4c9002da864c9ed0b85a6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bcb14d8e_1aee887a",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-06-24T04:43:46Z",
+      "side": 1,
+      "message": "I actually looked at that before attempting this change. The build is pretty involved (templates, more dependencies, etc..) and the currently Android.bp in that directory is only building for devices and doing lots of funny things.\n\nI\u0027m afraid that if I go down that path it\u0027s another non-trivial amount of yak shaving.",
+      "parentUuid": "496d6a1c_b24b6552",
+      "revId": "cfd191ebafb124e70cf4c9002da864c9ed0b85a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
