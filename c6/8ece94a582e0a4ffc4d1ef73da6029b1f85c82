@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Autosubmit+1: Tiem Song <tiem@google.com>
+Code-Review+2: Andrea Falcone <asfalcone@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Wed, 24 Jun 2020 12:24:40 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1347784
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
