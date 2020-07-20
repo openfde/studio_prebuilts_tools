@@ -34,6 +34,24 @@
       "revId": "f5a80fdefec6f18043f3404e9e666ffdc417afaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dadeabf3_ed144f68",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-20T19:31:03Z",
+      "side": 1,
+      "message": "🤷‍♂️ I\u0027ve been starting to force the issue, since tree size has been an issue for a number of people. It also starts to make it super clear that these side branches are still responsible for maintaining their own dependencies -- if we stop using something on this branch, it\u0027s generally not going to get updates anymore (if they were ever picking them up before)\n\nHaven\u0027t really started doing it to the m2 folder yet though, and even though it\u0027s ~2% of an AOSP checkout, there are still larger problems that are less likely to break builds.",
+      "parentUuid": "3c3a47d3_99a2fdd6",
+      "revId": "f5a80fdefec6f18043f3404e9e666ffdc417afaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
