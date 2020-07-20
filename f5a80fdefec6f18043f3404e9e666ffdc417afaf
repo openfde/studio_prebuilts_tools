@@ -16,6 +16,24 @@
       "revId": "f5a80fdefec6f18043f3404e9e666ffdc417afaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c3a47d3_99a2fdd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-07-20T19:08:12Z",
+      "side": 1,
+      "message": "That\u0027s harder, I have no idea what non platform build manifests refer to these branches.  I think that needs to be part of a larger cleanup to figure out who is actually using these branches and what files they are using.",
+      "parentUuid": "4daf035c_48681e16",
+      "revId": "f5a80fdefec6f18043f3404e9e666ffdc417afaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
