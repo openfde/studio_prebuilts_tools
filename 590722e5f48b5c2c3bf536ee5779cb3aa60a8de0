@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f5ca1011_744b1dd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-07-27T18:14:00Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "6e53414a_2cf12281",
+      "revId": "590722e5f48b5c2c3bf536ee5779cb3aa60a8de0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8cd29918_eb9916d5",
         "filename": "common/m2/Android.bp",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "590722e5f48b5c2c3bf536ee5779cb3aa60a8de0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82756087_b8b16eb5",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2020-07-27T18:14:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8cd29918_eb9916d5",
+      "revId": "590722e5f48b5c2c3bf536ee5779cb3aa60a8de0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
