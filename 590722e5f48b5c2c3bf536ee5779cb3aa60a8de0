@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e53414a_2cf12281",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-07-27T17:52:50Z",
+      "side": 1,
+      "message": "If you put the same topic on this and the external/grpc-java-java change that uses it you can run presubmit on them together.",
+      "revId": "590722e5f48b5c2c3bf536ee5779cb3aa60a8de0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8cd29918_eb9916d5",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-07-27T17:52:50Z",
+      "side": 1,
+      "message": "Can you add visibility: [\"//external/grpc-grpc-java/netty/shaded\"] here?",
+      "revId": "590722e5f48b5c2c3bf536ee5779cb3aa60a8de0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
