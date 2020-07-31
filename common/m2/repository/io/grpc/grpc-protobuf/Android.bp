@@ -18,3 +18,8 @@ java_import_host {
     name: "grpc-java-protobuf-1.0.1",
     jars: ["1.0.1/grpc-protobuf-1.0.1.jar"],
 }
+
+java_import_host {
+    name: "grpc-java-protobuf-1.31.0",
+    jars: ["1.31.0/grpc-protobuf-1.31.0.jar"],
+}
