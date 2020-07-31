@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Jul 31 11:09:27 CST 2020
+grpc-protobuf-1.31.0.jar>central=
+grpc-protobuf-1.31.0.pom>central=
