@@ -1,0 +1,31 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004132831",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1382116?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4a097193_fd778da0",
+        "filename": "common/m2/repository/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pom",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-31T06:45:44Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary/secondary\u0027 or \u0027manager/worker\u0027; see https://source.android.com/setup/contribute/respectful-code for more details.",
+      "range": {
+        "startLine": 90,
+        "startChar": 65,
+        "endLine": 90,
+        "endChar": 71
+      },
+      "revId": "e7f14997e97f0264a9c30a28fa9208432cc961fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
