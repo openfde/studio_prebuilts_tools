@@ -18,3 +18,8 @@ java_import_host {
     name: "grpc-java-stub-1.0.1",
     jars: ["1.0.1/grpc-stub-1.0.1.jar"],
 }
+
+java_import_host {
+    name: "grpc-java-stub-1.31.0",
+    jars: ["1.31.0/grpc-stub-1.31.0.jar"],
+}
