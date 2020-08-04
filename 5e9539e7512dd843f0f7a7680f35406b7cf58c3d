@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55b5986a_a72bb90f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1733010
+      },
+      "writtenOn": "2020-08-04T04:26:57Z",
+      "side": 1,
+      "message": "Hi Colin,\nI follow your comment in https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1382116. However, I still need the javax annotation package to build the gRPC servier. \nPlease take a look.",
+      "revId": "5e9539e7512dd843f0f7a7680f35406b7cf58c3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
