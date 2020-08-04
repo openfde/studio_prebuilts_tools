@@ -16,6 +16,23 @@
       "revId": "5e9539e7512dd843f0f7a7680f35406b7cf58c3d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b7ca98e_05466e9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-04T05:42:44Z",
+      "side": 1,
+      "message": "Which annotations do you need?  If we need it it should go in prebuilts/tools/common/m2/Android.bp with the rest of the prebuilt modules.",
+      "revId": "5e9539e7512dd843f0f7a7680f35406b7cf58c3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
