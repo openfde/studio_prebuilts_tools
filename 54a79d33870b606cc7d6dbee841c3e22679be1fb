@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "74bc1762_8543861f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-04T01:09:01Z",
+      "side": 1,
+      "message": "Please use the files built from external/grpc-grpc-java instead.",
+      "revId": "54a79d33870b606cc7d6dbee841c3e22679be1fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
