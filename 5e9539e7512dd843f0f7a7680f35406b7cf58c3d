@@ -33,6 +33,24 @@
       "revId": "5e9539e7512dd843f0f7a7680f35406b7cf58c3d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01a07e61_6d8381b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1733010
+      },
+      "writtenOn": "2020-08-04T06:00:30Z",
+      "side": 1,
+      "message": "I found the annotation already been included in rule \"javax-annotation-api-prebuilt-host-jar\". Thank you Colin.",
+      "parentUuid": "6b7ca98e_05466e9a",
+      "revId": "5e9539e7512dd843f0f7a7680f35406b7cf58c3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
