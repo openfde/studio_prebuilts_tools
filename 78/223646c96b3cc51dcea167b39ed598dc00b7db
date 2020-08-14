@@ -1,0 +1,9 @@
+Code-Review+2: Lalit Maganti <lalitm@google.com>
+Presubmit-Ready+1: Lalit Maganti <lalitm@google.com>
+Autosubmit+1: Lalit Maganti <lalitm@google.com>
+Bypass-Presubmit+1: Lalit Maganti <lalitm@google.com>
+Submitted-by: Lalit Maganti <lalitm@google.com>
+Submitted-at: Fri, 14 Aug 2020 14:08:34 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1398497
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
