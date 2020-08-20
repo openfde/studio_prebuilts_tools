@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af244faa_8dfdca90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2020-08-20T21:52:48Z",
+      "side": 1,
+      "message": "The actual fix for the referenced bug is nearly complete, and I\u0027d like to submit this as soon as that goes in.\n\nIoannis / Lalit can you please provide the owners review when you get the chance?",
+      "revId": "d6afb9b48de9a5af0ba7cc4081484fca8d9bc756",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
