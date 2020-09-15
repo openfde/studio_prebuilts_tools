@@ -51,6 +51,42 @@
       "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a0151f2_f568c622",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1339259
+      },
+      "writtenOn": "2020-09-15T17:00:55Z",
+      "side": 1,
+      "message": "Thanks for confirming this!",
+      "parentUuid": "882142c4_2dd1c0d6",
+      "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90b26e64_ec4847ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1339259
+      },
+      "writtenOn": "2020-09-15T17:00:55Z",
+      "side": 1,
+      "message": "Thanks",
+      "parentUuid": "dcd529b1_f1eb70a9",
+      "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
