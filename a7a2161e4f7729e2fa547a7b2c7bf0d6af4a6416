@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "33ecde86_97f2ade7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2020-09-15T07:43:34Z",
+      "side": 1,
+      "message": "Unless this change is cosmetic-only this is unlikely to make any difference.\ntarget_buffer:0 is the default, you are just making it explicit but not changing any behavior.\nis this intended?",
+      "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
