@@ -16,6 +16,24 @@
       "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dcd529b1_f1eb70a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1339259
+      },
+      "writtenOn": "2020-09-15T16:48:17Z",
+      "side": 1,
+      "message": "target_buffer defaulting to 0 is what I was expecting in https://buganizer.corp.google.com/issues/168558966#comment2, but there wasn\u0027t other related perfetto CLs in the range, which led me to suspect if a new shared memory buffer will be allocated to hold all those non-specified datasources.\n\nBesides this, I feel it\u0027s good to align.",
+      "parentUuid": "33ecde86_97f2ade7",
+      "revId": "a7a2161e4f7729e2fa547a7b2c7bf0d6af4a6416",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
