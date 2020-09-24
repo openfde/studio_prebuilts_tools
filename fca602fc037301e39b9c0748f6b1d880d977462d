@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "15c2a338_60465624",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-09-24T17:47:41Z",
+      "side": 1,
+      "message": "Add Merged-In: I0d2ba5598685bca81593ca5083ba656f79bb9b49, and similar for the other CLs in the topic.",
+      "revId": "fca602fc037301e39b9c0748f6b1d880d977462d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
