@@ -1,0 +1,7 @@
+Code-Review+2: Lalit Maganti <lalitm@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Collin Fijalkovich <cfijalkovich@google.com>
+Submitted-at: Tue, 06 Oct 2020 23:30:26 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1451441
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
