@@ -1,0 +1,9 @@
+Code-Review+2: Gopinath Elanchezhian <gelanchezhian@google.com>
+Code-Review+2: Ioannis Ilkos <ilkos@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Submitted-by: Midas Chien <midaschieh@google.com>
+Submitted-at: Thu, 19 Nov 2020 01:05:28 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1501891
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
