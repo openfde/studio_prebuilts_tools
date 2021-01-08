@@ -1,0 +1,4 @@
+java_import_host {
+    name: "google-api-java-client",
+    jars: ["libs/*.jar"],
+}
