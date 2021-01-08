@@ -1,0 +1,10 @@
+How to recreate this.
+
+=========================================================
+
+Download the latest google-api-java-client library from
+https://developers.google.com/api-client-library/java/google-api-java-client/download
+Clicking on Older downloads may yield a newer version.  b/176933507
+
+Follow android third party instructions at: go/a3p
+Create Android.bp and HOWTO.txt (this file)

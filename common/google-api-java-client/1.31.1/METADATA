@@ -1,0 +1,17 @@
+name: "google-api-java-client"
+description:
+    "Java client library for accessing any HTTP-based API on the web, not just "
+    "Google APIs."
+
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://github.com/googleapis/google-api-java-client"
+  }
+  url {
+    type: GIT
+    value: "https://search.maven.org/search?q=g:com.google.api-client%20AND%20a:google-api-client-assembly"
+  }
+  version: "1.31.1"
+  last_upgrade_date { year: 2021 month: 1 day: 7 }
+}
