@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6874442c_df9dcea9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-01-08T00:45:12Z",
+      "side": 1,
+      "message": "Can you also replace the usage at test/suite_harness/common/host-side/tradefed/Android.bp and then delete the old version?",
+      "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
