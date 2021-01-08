@@ -1,0 +1,18 @@
+How to recreate this.
+
+=========================================================
+
+Download the latest google-api-java-client library from
+https://developers.google.com/api-client-library/java/google-api-java-client/download
+Clicking on Older downloads may yield a newer version.  b/176933507
+
+Follow android third party instructions at: go/a3p
+Create Android.bp and HOWTO.txt (this file)
+
+Move guava library that already exist in external to excluded directory:
+$ mkdir excluded
+
+p520 Fri Jan 08 04:38:43 update-google-api-java-client /m/a-aosp/prebuilts/tools/common/google-api-java-client/1.31.1/libs
+$ mv -v *guava* excluded/
+renamed 'guava-29.0-android.jar' -> 'excluded/guava-29.0-android.jar'
+renamed 'listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar' -> 'excluded/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar'
