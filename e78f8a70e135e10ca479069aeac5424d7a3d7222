@@ -16,6 +16,24 @@
       "message": "Can you also replace the usage at test/suite_harness/common/host-side/tradefed/Android.bp and then delete the old version?",
       "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85824894_d2337c61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054268
+      },
+      "writtenOn": "2021-01-08T01:03:26Z",
+      "side": 1,
+      "message": "Done. aosp/1543281  Don\u0027t know what old version to delete.\nThanks!",
+      "parentUuid": "6874442c_df9dcea9",
+      "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
