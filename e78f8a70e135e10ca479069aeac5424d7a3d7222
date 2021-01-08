@@ -52,6 +52,24 @@
       "parentUuid": "85824894_d2337c61",
       "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b30eba2_befaddca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054268
+      },
+      "writtenOn": "2021-01-08T01:35:55Z",
+      "side": 1,
+      "message": "Feel a little nervous about that.  Can I do that in a follow up change?  The advantage of not doing it now is that if there is an issue it will be easier to test with out old version deleted.  I\u0027ll go ahead and delete 1.8.0-rc.",
+      "parentUuid": "bfa86be2_7b2fb0bd",
+      "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
