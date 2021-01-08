@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5fd5905_ef09f7f1",
+        "filename": "common/google-api-java-client/1.31.1/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-01-08T02:15:36Z",
+      "side": 1,
+      "message": "This is probably too broad, this is going to pick up dependencies like guava-29.0 which is just going to repeat the version mismatch problem with external/guava.  Anything that we have another version in the tree is going to need to be skipped here.  Unfortunately I don\u0027t have a good way to check which others exist.  I know we have gson somewhere, and jsr305 and error_prone_annotations in external/.",
+      "revId": "6a62a81319b2381c96e59e6922acbee7d1ad37fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
