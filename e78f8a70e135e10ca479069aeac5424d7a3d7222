@@ -34,6 +34,24 @@
       "parentUuid": "6874442c_df9dcea9",
       "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfa86be2_7b2fb0bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-01-08T01:19:00Z",
+      "side": 1,
+      "message": "I think you can delete the whole prebuilts/tools/common/google-api-java-client/1.23.0 directory, and probably the 1.8.0-rc directory too.",
+      "parentUuid": "85824894_d2337c61",
+      "revId": "e78f8a70e135e10ca479069aeac5424d7a3d7222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
