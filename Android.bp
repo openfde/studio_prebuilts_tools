@@ -12,6 +12,16 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+package {
+    default_applicable_licenses: ["prebuilts_tools_license"],
+}
+
+license {
+    name: "prebuilts_tools_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-MIT","SPDX-license-identifier-MPL-1.0","SPDX-license-identifier-ICU","SPDX-license-identifier-LGPL","SPDX-license-identifier-CPL-1.0","legacy_reciprocal","legacy_by_exception_only","SPDX-license-identifier-BSD","SPDX-license-identifier-MPL-1.1"],
+}
+
 droiddoc_exported_dir {
     name: "api-versions-jars-dir",
     path: "common/api-versions",

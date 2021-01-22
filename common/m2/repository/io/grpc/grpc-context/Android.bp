@@ -14,6 +14,16 @@
 // limitations under the License.
 //
 
+package {
+    default_applicable_licenses: ["prebuilts_tools_common_m2_repository_io_grpc_grpc-context_license"],
+}
+
+license {
+    name: "prebuilts_tools_common_m2_repository_io_grpc_grpc-context_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0","SPDX-license-identifier-BSD"],
+}
+
 java_import_host {
     name: "grpc-java-context-1.0.1",
     jars: ["1.0.1/grpc-context-1.0.1.jar"],

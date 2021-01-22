@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["prebuilts_tools_common_m2_repository_net_sf_jopt-simple_license"],
+}
+
+license {
+    name: "prebuilts_tools_common_m2_repository_net_sf_jopt-simple_license",
+    license_kinds: ["SPDX-license-identifier-MIT"],
+    license_text: ["NOTICE"],
+}

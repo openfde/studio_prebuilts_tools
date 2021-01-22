@@ -14,6 +14,17 @@
 // limitations under the License.
 //
 
+package {
+    default_applicable_licenses: ["prebuilts_tools_common_google-api-java-client_1.23.0_license"],
+}
+
+license {
+    name: "prebuilts_tools_common_google-api-java-client_1.23.0_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["LICENSE.txt","NOTICE.txt"],
+}
+
 java_import_host {
     name: "google-api-java-client-min-repackaged",
     jars: ["google-api-java-client-min-repackaged-1.23.0.jar"],
