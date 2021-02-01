@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "922b45a1_713c0e84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2021-02-01T17:09:22Z",
+      "side": 1,
+      "message": "Since you are there, don\u0027t you need also:\n\natrace_apps: \"com.google.android.GoogleCamera\"\n\n? IIRC \"camera\" is only the HAL,not the atrace events from the app ",
+      "revId": "235f0bcc2ddf8da1526107c67a8f7311b8d3506a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
