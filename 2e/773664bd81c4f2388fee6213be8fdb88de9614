@@ -1,0 +1,10 @@
+Open-Source-Licensing+2: Bob Badour <bbadour@google.com>
+Open-Source-Licensing+2: Dashiell Renaud <rend@google.com>
+Presubmit-Verified+2: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Code-Review+2: Bob Badour <bbadour@google.com>
+Submitted-by: Bob Badour <bbadour@google.com>
+Submitted-at: Wed, 10 Feb 2021 21:36:46 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/tools/+/1574001
+Project: platform/prebuilts/tools
+Branch: refs/heads/master
