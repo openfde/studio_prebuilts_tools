@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1c33421_e1d7301c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2021-03-16T16:25:00Z",
+      "side": 1,
+      "message": "Normally, prebuilts are added with a matching Android.bp file so it can be used by the build.",
+      "revId": "8f0eddcbf936c66f26428a084efea456ff72b203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
