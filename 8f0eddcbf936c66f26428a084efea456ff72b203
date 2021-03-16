@@ -16,6 +16,24 @@
       "message": "Normally, prebuilts are added with a matching Android.bp file so it can be used by the build.",
       "revId": "8f0eddcbf936c66f26428a084efea456ff72b203",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1549d53_b44722b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2021-03-16T23:16:53Z",
+      "side": 1,
+      "message": "Thanks for the heads up.  I opened a revert for this change since we\u0027re deprioritizing framework build integration for now.  Once we\u0027re ready to pick back up we\u0027ll need to update this jar with a newer version of dackka, so I went ahead and removed it so it won\u0027t be used in the meantime.",
+      "parentUuid": "f1c33421_e1d7301c",
+      "revId": "8f0eddcbf936c66f26428a084efea456ff72b203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
