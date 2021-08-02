@@ -16,6 +16,24 @@
       "message": "This only has sources, is that right?",
       "revId": "2d88411acbac2992b217291037dc2fc1242c33d2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8653764_8d5531aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-08-02T17:03:20Z",
+      "side": 1,
+      "message": "The original change had both classes and sources, but the cherry-pick dropped the classes because they are already present in the branch.",
+      "parentUuid": "8ebfcae7_9703b434",
+      "revId": "2d88411acbac2992b217291037dc2fc1242c33d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
