@@ -16,6 +16,24 @@
       "message": "I guess these are dependencies of AndroidX?",
       "revId": "f47fcaf51130189c1c56940d105b0b4fb4256845",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d65c9af8_1ef00d0d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2021-08-02T15:51:05Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "b0743818_112dd380",
+      "revId": "f47fcaf51130189c1c56940d105b0b4fb4256845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
