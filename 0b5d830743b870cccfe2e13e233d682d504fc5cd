@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef8921ac_8b5f20f9",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_multi_user_tests.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2021-09-28T01:35:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8602035e_20744263",
+      "range": {
+        "startLine": 15,
+        "startChar": 53,
+        "endLine": 15,
+        "endChar": 65
+      },
+      "revId": "0b5d830743b870cccfe2e13e233d682d504fc5cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bf3b9a44_13e94b81",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-09-27T23:52:30Z",
       "side": 1,
       "message": "Out of curiosity, the other trace didn\u0027t have this. Does that matter?\n\nI don\u0027t know what most of the items in this trace and the other trace do, so I\u0027m taking your word on them. :)",
+      "range": {
+        "startLine": 30,
+        "startChar": 12,
+        "endLine": 30,
+        "endChar": 45
+      },
+      "revId": "0b5d830743b870cccfe2e13e233d682d504fc5cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f39a00c_db53ab79",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_multi_user_tests.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2021-09-28T01:35:56Z",
+      "side": 1,
+      "message": "I dont have much idea on the contents of the trace config as well. Already existing ones are defined by the perfetto team or the perf team. I dont think this will cause an issue. We can always change it later if this add too much data in the perfetto trace file.",
+      "parentUuid": "bf3b9a44_13e94b81",
       "range": {
         "startLine": 30,
         "startChar": 12,
