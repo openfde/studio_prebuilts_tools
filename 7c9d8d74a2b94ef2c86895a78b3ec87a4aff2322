@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19400e2d_077fecd3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056183
+      },
+      "writtenOn": "2022-01-21T18:58:46Z",
+      "side": 1,
+      "message": "(This is affecting android12-tests-dev, which points at android12-release - is this the right way to land this cleanup in this branch?)",
+      "revId": "7c9d8d74a2b94ef2c86895a78b3ec87a4aff2322",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
