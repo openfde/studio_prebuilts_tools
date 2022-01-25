@@ -33,6 +33,24 @@
       "message": "aosp/*-release branches are not the right branches to make changes. Those branches are snapshots from the corresponding internal branches. They can be overwritten when we push the internal branches out in the future.",
       "revId": "7c9d8d74a2b94ef2c86895a78b3ec87a4aff2322",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23ca9a88_a41687fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056183
+      },
+      "writtenOn": "2022-01-25T15:16:17Z",
+      "side": 1,
+      "message": "Ah Ok, I see this is being discussed in b/215442112",
+      "parentUuid": "9ad3e783_a8c6d6e2",
+      "revId": "7c9d8d74a2b94ef2c86895a78b3ec87a4aff2322",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
