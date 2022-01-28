@@ -295,3 +295,21 @@ java_import_host {
     name: "jsoup-1.6.3",
     jars: ["repository/org/jsoup/jsoup/1.6.3/jsoup-1.6.3.jar"],
 }
+
+java_import {
+    name: "flogger-0.5.1",
+    jars: ["repository/com/google/flogger/flogger/0.5.1/flogger-0.5.1.jar"],
+    host_supported: true,
+}
+
+java_import {
+    name: "symbol-processing-api",
+    jars: ["repository/com/google/devtools/ksp/symbol-processing-api/1.4.10-dev-experimental-20201110/symbol-processing-api-1.4.10-dev-experimental-20201110.jar"],
+    host_supported: true,
+}
+
+android_library_import {
+    name: "mobly-snippet-lib-1.3.1-aar",
+    aars: ["repository/com/google/android/mobly/mobly-snippet-lib/1.3.1/mobly-snippet-lib-1.3.1.aar"],
+    sdk_version: "current",
+}
