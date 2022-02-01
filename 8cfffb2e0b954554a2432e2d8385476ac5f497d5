@@ -16,6 +16,23 @@
       "message": "As far as i know, grpc was on-purpose excluded from Android and purely added for tools.\n\nYou would need an architecture review by appropriate folks to switch that. I cannot take that decision.",
       "revId": "8cfffb2e0b954554a2432e2d8385476ac5f497d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9b7141d_d93fae43",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885151
+      },
+      "writtenOn": "2022-02-01T18:12:27Z",
+      "side": 1,
+      "message": "Hi Julien, \n\nThis is still work in progress.\n\nWe will come up with a detailed explanation in the next few days :) ",
+      "revId": "8cfffb2e0b954554a2432e2d8385476ac5f497d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
