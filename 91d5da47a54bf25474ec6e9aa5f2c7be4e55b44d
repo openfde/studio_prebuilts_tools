@@ -16,6 +16,23 @@
       "message": "+enh as I\u0027ve lost Android-Architecture-Review",
       "revId": "91d5da47a54bf25474ec6e9aa5f2c7be4e55b44d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2936e561_ed1aa22d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-02-15T16:24:05Z",
+      "side": 1,
+      "message": "over to narayan for java...",
+      "revId": "91d5da47a54bf25474ec6e9aa5f2c7be4e55b44d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
