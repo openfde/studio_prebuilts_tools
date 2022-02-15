@@ -33,6 +33,24 @@
       "message": "Hi Julien, \n\nThis is still work in progress.\n\nWe will come up with a detailed explanation in the next few days :) ",
       "revId": "8cfffb2e0b954554a2432e2d8385476ac5f497d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b64b5f91_7e5a89d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1904823
+      },
+      "writtenOn": "2022-02-15T15:02:54Z",
+      "side": 1,
+      "message": "As discussed:\n\nWe added a new build rule for Netty to be available for device-side targets with a visibility field to indicate that it is only used for the Blueberry server. As it was also in the process of being merged, we grouped all the CLs on the same topic: Blueberry gRPC java. \n\nThe Blueberry server is declared as a test app and thus won\u0027t be compiled for any production build.\n\nWe filed the 3P security questionnaire, assigning the Blueberry team responsible for the maintenance of Netty for device-side targets (host-side targets will still be handled by the Tradefed team as today). We got LGTM from @kdeus.",
+      "parentUuid": "c2e03e0f_05207506",
+      "revId": "8cfffb2e0b954554a2432e2d8385476ac5f497d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
