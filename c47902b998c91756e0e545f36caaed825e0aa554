@@ -16,6 +16,23 @@
       "message": "PTAL, more details on the bug.",
       "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8c3073c_95f96a12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2022-07-01T22:34:11Z",
+      "side": 1,
+      "message": "Can we also do it for all the other configs in this folder?\n\nhttps://source.corp.google.com/android/prebuilts/tools/linux-x86_64/perfetto/configs/",
+      "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
