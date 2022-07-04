@@ -50,6 +50,42 @@
       "message": "Thank you, can we also add this to the rest of the configs in prebuilts/tools/linux-x86_64/perfetto/configs/",
       "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4872bb1_4089aab8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1128769
+      },
+      "writtenOn": "2022-07-04T11:58:57Z",
+      "side": 1,
+      "message": "The option only does anything if \"symbolize_ksyms: true\" is set. And only this config requires kallsyms right now.\n\nSo there are two options:\n(a) make all configs request kallsyms to make perfetto initialisation perform the same amount of work -\u003e more predictable, even if the delay itself is unnecessary.\n(b) add the option only to configs that require kallsyms (i.e. the current patch set).\n\nI have no strong opinions, do you prefer (a) then?",
+      "parentUuid": "e8c3073c_95f96a12",
+      "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e952754_a911397e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1128769
+      },
+      "writtenOn": "2022-07-04T11:58:57Z",
+      "side": 1,
+      "message": "The option only does anything if \"symbolize_ksyms: true\" is set. And only this config requires kallsyms right now.\n\nSo there are two options:\n(a) make all configs request kallsyms to make perfetto initialisation perform the same amount of work -\u003e more predictable, even if the delay itself is unnecessary.\n(b) add the option only to configs that require kallsyms (i.e. the current patch set).\n\nI have no strong opinions, do you prefer (a) then?",
+      "parentUuid": "cb5e708a_8c094f46",
+      "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
