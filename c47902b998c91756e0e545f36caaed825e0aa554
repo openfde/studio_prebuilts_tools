@@ -33,6 +33,23 @@
       "message": "Can we also do it for all the other configs in this folder?\n\nhttps://source.corp.google.com/android/prebuilts/tools/linux-x86_64/perfetto/configs/",
       "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb5e708a_8c094f46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2022-07-04T11:14:26Z",
+      "side": 1,
+      "message": "Thank you, can we also add this to the rest of the configs in prebuilts/tools/linux-x86_64/perfetto/configs/",
+      "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
