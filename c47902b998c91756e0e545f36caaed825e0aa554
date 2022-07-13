@@ -122,6 +122,24 @@
       "parentUuid": "e4872bb1_4089aab8",
       "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f17dd105_29c76dc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2022-07-13T08:58:55Z",
+      "side": 1,
+      "message": "Keeping (b) feels more reasonable to me",
+      "parentUuid": "caa88d36_d9fcbee9",
+      "revId": "c47902b998c91756e0e545f36caaed825e0aa554",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
