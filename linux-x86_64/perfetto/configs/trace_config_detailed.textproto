@@ -49,6 +49,10 @@ data_sources {
       buffer_size_kb: 16384
       drain_period_ms: 250
 
+      # Initialize synchronously and add option to avoid teardown
+      symbolize_ksyms: true
+      ksyms_mem_policy: KSYMS_RETAIN
+
       # Store certain high-volume "sched" ftrace events in a denser format
       # (falling back to the default format if not supported by the tracer).
       compact_sched {
