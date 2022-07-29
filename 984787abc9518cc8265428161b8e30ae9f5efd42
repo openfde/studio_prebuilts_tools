@@ -33,6 +33,24 @@
       "message": "add a link to b/239951079 so people in the future can have more context about what this is about?\n\nI\u0027d probably reword the comment as \"# Avoid re-parsing kallsyms on every test run, as it takes 200-500ms per run. See b/239951079\"",
       "revId": "984787abc9518cc8265428161b8e30ae9f5efd42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1754fc61_1907f811",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_detailed.textproto",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2022-07-29T17:34:16Z",
+      "side": 1,
+      "message": "Sure.",
+      "parentUuid": "b73029a8_8434501f",
+      "revId": "984787abc9518cc8265428161b8e30ae9f5efd42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
