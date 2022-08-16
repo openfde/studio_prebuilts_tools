@@ -33,6 +33,24 @@
       "message": "Likely the wrong person to approve this. Does com.squareup.wire really come from androidx-platfrom-dev?",
       "revId": "4fb92fb30b9cb0f066c0dce673a8d8f93550dce8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a46d059_1ed79f22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131148
+      },
+      "writtenOn": "2022-08-16T17:45:58Z",
+      "side": 1,
+      "message": "Ah, apologies. Yes, we pull com.squareup.wire from androidx-platform-dev (under /prebuilts/androidx/external/...) to match what\u0027s in the platform so the versions match.",
+      "parentUuid": "7f3061e1_303c5d6b",
+      "revId": "4fb92fb30b9cb0f066c0dce673a8d8f93550dce8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
