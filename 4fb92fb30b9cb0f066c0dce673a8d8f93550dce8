@@ -16,6 +16,23 @@
       "message": "Not sure if I didn\u0027t add you or added you to the wrong CL. Apologies if I\u0027m double-doing this.",
       "revId": "4fb92fb30b9cb0f066c0dce673a8d8f93550dce8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f3061e1_303c5d6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1364182
+      },
+      "writtenOn": "2022-08-16T15:59:42Z",
+      "side": 1,
+      "message": "Likely the wrong person to approve this. Does com.squareup.wire really come from androidx-platfrom-dev?",
+      "revId": "4fb92fb30b9cb0f066c0dce673a8d8f93550dce8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
