@@ -67,10 +67,20 @@
     <dependencies>
       <dependency>
         <groupId>com.google.protobuf</groupId>
+<<<<<<< HEAD   (9ae5a0 Merge "Update lab trace config to avoid ksyms teardown.")
         <artifactId>protobuf-bom</artifactId>
         <version>${project.version}</version>
         <type>pom</type>
         <scope>import</scope>
+=======
+        <artifactId>protobuf-java</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.google.protobuf</groupId>
+        <artifactId>protobuf-java-util</artifactId>
+        <version>${project.version}</version>
+>>>>>>> BRANCH (16e66f Snap for 8287101 from 574621e63c051cf4fadc8a9ccb7d53f0d2eca9)
       </dependency>
       <dependency>
         <groupId>junit</groupId>
