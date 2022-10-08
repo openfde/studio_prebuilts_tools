@@ -16,6 +16,23 @@
       "message": "This fixes the issue where the presubmit hook running google-java-format fails when run with JDK 16 or newer. Adding the `--add-export` unconditionally as it is supported from JDK 9 onward.",
       "revId": "3e5a2a0b1646a0f851c7518bc1956d37beacbebe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a94de8c_b3bdcd9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2022-10-08T21:12:22Z",
+      "side": 1,
+      "message": "Any concerns it might break for older default java in PATH?",
+      "revId": "3e5a2a0b1646a0f851c7518bc1956d37beacbebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
