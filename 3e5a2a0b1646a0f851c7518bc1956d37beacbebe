@@ -33,6 +33,24 @@
       "message": "Any concerns it might break for older default java in PATH?",
       "revId": "3e5a2a0b1646a0f851c7518bc1956d37beacbebe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79d7e03b_3ccc376a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-10-09T07:06:18Z",
+      "side": 1,
+      "message": "It would break if Java 8, or earlier, is used. By default we use 11, so it should be fine. If needed we can add code that checks which version of Java is used and only add the flags for newer versions.",
+      "parentUuid": "3a94de8c_b3bdcd9c",
+      "revId": "3e5a2a0b1646a0f851c7518bc1956d37beacbebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
