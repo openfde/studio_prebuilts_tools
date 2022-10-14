@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "86b49167_9ddb3d4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-10-14T18:20:45Z",
+      "side": 1,
+      "message": "We have gson in external/gson, can you use that instead?\n\nb/253084079 is working on importing external/truth, hopefully that will cover these additional truth extension too.",
+      "revId": "1f591f35a16d01f76c6f063e3c57d5b9be1fe011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cb08432b_3749a753",
         "filename": "common/m2/Android.bp",
         "patchSetId": 2
