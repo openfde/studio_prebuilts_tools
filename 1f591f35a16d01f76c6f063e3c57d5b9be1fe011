@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ea91c26d_93708863",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-10-14T18:24:56Z",
+      "side": 1,
+      "message": "Delete this, gson is available in source form as \"gson\".",
+      "revId": "1f591f35a16d01f76c6f063e3c57d5b9be1fe011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cb08432b_3749a753",
         "filename": "common/m2/Android.bp",
         "patchSetId": 2
