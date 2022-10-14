@@ -77,13 +77,6 @@ java_import_host {
 }
 
 java_import {
-    name: "gson-prebuilt-jar",
-    jars: ["repository/com/google/code/gson/gson/2.9.1/gson-2.9.1.jar"],  //2.8.0
-    sdk_version: "current",
-    host_supported: true,
-}
-
-java_import {
     name: "guava-listenablefuture-prebuilt-jar",
     jars: ["repository/com/google/guava/guava/listenablefuture/1.0/listenablefuture-1.0.jar"],
     sdk_version: "current",
