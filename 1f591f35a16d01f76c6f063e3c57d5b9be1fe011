@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9d11a0e_0f8dc63b",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-10-14T18:25:40Z",
+      "side": 1,
+      "message": "Just noticed that Colin made the same comment",
+      "parentUuid": "ea91c26d_93708863",
+      "revId": "1f591f35a16d01f76c6f063e3c57d5b9be1fe011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cb08432b_3749a753",
