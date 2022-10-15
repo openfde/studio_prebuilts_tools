@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2e2aca0f_e37906a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2022-10-15T00:49:33Z",
+      "side": 1,
+      "message": "Done https://android-review.googlesource.com/c/platform/prebuilts/tools/+/2256194",
+      "parentUuid": "86b49167_9ddb3d4f",
+      "revId": "1f591f35a16d01f76c6f063e3c57d5b9be1fe011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ea91c26d_93708863",
         "filename": "common/m2/Android.bp",
         "patchSetId": 2
@@ -66,6 +84,30 @@
       "writtenOn": "2022-10-14T17:29:22Z",
       "side": 1,
       "message": "The comment might no longer needed.",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 81
+      },
+      "revId": "1f591f35a16d01f76c6f063e3c57d5b9be1fe011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04ae569d_f50b7725",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2022-10-15T00:49:33Z",
+      "side": 1,
+      "message": "I think this was due to external/gson using 2.8.0 and being too old.",
+      "parentUuid": "cb08432b_3749a753",
       "range": {
         "startLine": 81,
         "startChar": 0,
