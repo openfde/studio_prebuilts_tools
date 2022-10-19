@@ -34,7 +34,16 @@ import subprocess
 import io
 import sys
 import locale
-from distutils.spawn import find_executable
+
+# TODO: switch to an alternative of distutils per PEP 632
+# We need to suppress the warning to keep stderr clear for google-java-format.py.
+# It needs to use stderr to catch errors in google-java-format since it cannot
+# detect a non-zero error code until
+# https://github.com/google/google-java-format/pull/848 is merged.
+import warnings
+with warnings.catch_warnings():
+    warnings.filterwarnings("ignore",category=DeprecationWarning)
+    from distutils.spawn import find_executable
 
 def main():
   parser = argparse.ArgumentParser(description=
