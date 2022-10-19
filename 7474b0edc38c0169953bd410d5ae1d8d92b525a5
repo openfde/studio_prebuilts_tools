@@ -70,6 +70,30 @@
       },
       "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e453d474_1ba13109",
+        "filename": "common/google-java-format/google-java-format-diff.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1944372
+      },
+      "writtenOn": "2022-10-19T23:17:37Z",
+      "side": 1,
+      "message": "Sorry that was unclear. This script will break in 3.12, so we have until then to change the code. I haven\u0027t looked deeply into the fix, but it looks like the PEP has a simple solution\n\nhere\u0027s the bug for tracking. just not sure if buganizer links belong in AOSP code\nb/254537505",
+      "parentUuid": "aa421dfe_2ad04e32",
+      "range": {
+        "startLine": 38,
+        "startChar": 2,
+        "endLine": 38,
+        "endChar": 6
+      },
+      "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
