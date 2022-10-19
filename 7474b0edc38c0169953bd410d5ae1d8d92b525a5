@@ -46,6 +46,30 @@
       },
       "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa421dfe_2ad04e32",
+        "filename": "common/google-java-format/google-java-format-diff.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1609189
+      },
+      "writtenOn": "2022-10-19T23:07:45Z",
+      "side": 1,
+      "message": "Ack it sounds we shouldn\u0027t track it at the moment as we\u0027re still unsure when that\u0027s going to be ready.",
+      "parentUuid": "21804616_8aff0ca4",
+      "range": {
+        "startLine": 38,
+        "startChar": 2,
+        "endLine": 38,
+        "endChar": 6
+      },
+      "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
