@@ -94,6 +94,30 @@
       },
       "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e1e8642_3c6d0069",
+        "filename": "common/google-java-format/google-java-format-diff.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1609189
+      },
+      "writtenOn": "2022-10-19T23:30:04Z",
+      "side": 1,
+      "message": "I think we can left it out, don\u0027t worry.",
+      "parentUuid": "e453d474_1ba13109",
+      "range": {
+        "startLine": 38,
+        "startChar": 2,
+        "endLine": 38,
+        "endChar": 6
+      },
+      "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
