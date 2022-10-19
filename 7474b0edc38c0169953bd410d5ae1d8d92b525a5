@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36e846d2_5cbb7210",
+        "filename": "common/google-java-format/google-java-format-diff.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1609189
+      },
+      "writtenOn": "2022-10-19T20:51:39Z",
+      "side": 1,
+      "message": "TODO(b/?)",
+      "range": {
+        "startLine": 38,
+        "startChar": 2,
+        "endLine": 38,
+        "endChar": 6
+      },
+      "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
