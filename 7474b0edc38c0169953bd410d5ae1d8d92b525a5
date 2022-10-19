@@ -22,6 +22,30 @@
       },
       "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21804616_8aff0ca4",
+        "filename": "common/google-java-format/google-java-format-diff.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1944372
+      },
+      "writtenOn": "2022-10-19T22:30:19Z",
+      "side": 1,
+      "message": "Happy to make the change at some point (deprecation is in python3.12 and latest is 3.9 atm), but I was unsure if we put buganizer links in AOSP. should i add it?",
+      "parentUuid": "36e846d2_5cbb7210",
+      "range": {
+        "startLine": 38,
+        "startChar": 2,
+        "endLine": 38,
+        "endChar": 6
+      },
+      "revId": "7474b0edc38c0169953bd410d5ae1d8d92b525a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
