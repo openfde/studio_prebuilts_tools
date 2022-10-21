@@ -16,6 +16,24 @@
       "message": "This file seems unrelated",
       "revId": "ded35a4d5500e5c9909ba4a721bc2fbdcfeb2966",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "852dfc0b_a415f615",
+        "filename": "common/m2/repository/org/sonatype/oss/oss-parent/maven-metadata.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2022-10-21T18:51:18Z",
+      "side": 0,
+      "message": "I can remove it, but it\u0027s simply a byproduct of running maven to download the jars, if not me, the next dev to run the script will get this file.   It\u0027s maven\u0027s default pom all other poms inherit from.",
+      "parentUuid": "ed2c97c4_0681e579",
+      "revId": "ded35a4d5500e5c9909ba4a721bc2fbdcfeb2966",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
