@@ -34,6 +34,24 @@
       "parentUuid": "ed2c97c4_0681e579",
       "revId": "ded35a4d5500e5c9909ba4a721bc2fbdcfeb2966",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "858aa822_7d625913",
+        "filename": "common/m2/repository/org/sonatype/oss/oss-parent/maven-metadata.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-10-21T18:54:34Z",
+      "side": 0,
+      "message": "Ack",
+      "parentUuid": "852dfc0b_a415f615",
+      "revId": "ded35a4d5500e5c9909ba4a721bc2fbdcfeb2966",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
