@@ -188,12 +188,7 @@ java_library_static {
 
 java_library_static {
     name: "truth-prebuilt",
-    static_libs: [
-        "truth-prebuilt-jar",
-        "asm-9.2",
-        "diffutils-prebuilt-jar",
-        "guava",
-    ],
+    static_libs: ["truth"],
     host_supported: true,
     sdk_version: "current",
 }
@@ -201,7 +196,7 @@ java_library_static {
 // Wrapper for the above. TODO: Remove.
 java_library_host {
     name: "truth-host-prebuilt",
-    static_libs: ["truth-prebuilt"],
+    static_libs: ["truth"],
 }
 
 java_import {
