@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbf5b3a0_465cc179",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-11-02T00:44:49Z",
+      "side": 1,
+      "message": "Can you leave a comment here on the redirect and the cleanup?",
+      "revId": "2ca5e4f4843c36d9d7db40fb6bd7b77627f720db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
