@@ -16,6 +16,24 @@
       "message": "Sorry, we only allow this from the large-scale-change and only in the root of the project. You will need to find the correct license texts. Here and in other `license {}` modules.",
       "revId": "dd0cff61a296c3d3ee5d8b0f91c273e754b6e76b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08b39e06_882be8f1",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1897543
+      },
+      "writtenOn": "2022-11-03T01:49:16Z",
+      "side": 1,
+      "message": "Oh, I see, then what it the best practice if the license is found in the maven related .pom file?",
+      "parentUuid": "d097e6e1_5ba1b655",
+      "revId": "dd0cff61a296c3d3ee5d8b0f91c273e754b6e76b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
