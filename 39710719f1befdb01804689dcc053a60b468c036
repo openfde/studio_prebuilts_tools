@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2d505ba_0d363560",
+        "filename": "common/google-api-services-compute/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-07T17:54:53Z",
+      "side": 1,
+      "message": "I hunted down the probable build files in google3 //third_party and they are all Apache 2.0",
+      "parentUuid": "00cb4497_01dffa9c",
+      "revId": "39710719f1befdb01804689dcc053a60b468c036",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d7409d65_ebb1119d",
@@ -48,6 +66,24 @@
       "writtenOn": "2022-11-07T17:43:51Z",
       "side": 1,
       "message": "What actions did you take to determine this is the correct and complete list of licenses used when building the .jar file?",
+      "revId": "39710719f1befdb01804689dcc053a60b468c036",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eab50e6d_a458df0f",
+        "filename": "common/google-api-services-storage/1.24.1/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-07T17:54:53Z",
+      "side": 1,
+      "message": "I hunted down the probable build files in google3 //third_party and they are all Apache 2.0",
+      "parentUuid": "d7409d65_ebb1119d",
       "revId": "39710719f1befdb01804689dcc053a60b468c036",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
