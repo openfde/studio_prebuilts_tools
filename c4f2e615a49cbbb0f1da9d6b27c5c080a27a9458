@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0418321_d7deee6f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-07T18:02:36Z",
+      "side": 1,
+      "message": "Can you run this through bpfmt and remove any extraneous whitespace added by accident?",
+      "revId": "c4f2e615a49cbbb0f1da9d6b27c5c080a27a9458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab9806bd_a2c845af",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-07T18:02:36Z",
+      "side": 1,
+      "message": "whitepace",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 1
+      },
+      "revId": "c4f2e615a49cbbb0f1da9d6b27c5c080a27a9458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0af61348_c850af55",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-07T18:02:36Z",
+      "side": 1,
+      "message": "whitespace",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 1
+      },
+      "revId": "c4f2e615a49cbbb0f1da9d6b27c5c080a27a9458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
