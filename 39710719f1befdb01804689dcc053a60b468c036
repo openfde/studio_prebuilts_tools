@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "30a051cd_b7ec81b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1897543
+      },
+      "writtenOn": "2022-11-08T04:04:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7410c259_dbd3f1e2",
+      "revId": "39710719f1befdb01804689dcc053a60b468c036",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00cb4497_01dffa9c",
@@ -49,6 +67,42 @@
       "side": 1,
       "message": "I hunted down the probable build files in google3 //third_party and they are all Apache 2.0",
       "parentUuid": "00cb4497_01dffa9c",
+      "revId": "39710719f1befdb01804689dcc053a60b468c036",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3abb8a7a_15174d0a",
+        "filename": "common/google-api-services-compute/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1897543
+      },
+      "writtenOn": "2022-11-08T04:04:26Z",
+      "side": 1,
+      "message": "I download the license from https://mvnrepository.com. For example: https://mvnrepository.com/artifact/com.google.apis/google-api-services-compute/v1-rev181-1.23.0. Let me know if this way is not correct. Thanks!",
+      "parentUuid": "c2d505ba_0d363560",
+      "revId": "39710719f1befdb01804689dcc053a60b468c036",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0a43f9c_f6628723",
+        "filename": "common/google-api-services-compute/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1897543
+      },
+      "writtenOn": "2022-11-08T04:04:26Z",
+      "side": 1,
+      "message": "I download the license from",
+      "parentUuid": "c2d505ba_0d363560",
       "revId": "39710719f1befdb01804689dcc053a60b468c036",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
