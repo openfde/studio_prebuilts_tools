@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8cfe499_4b3d2889",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-11-09T13:16:55Z",
+      "side": 1,
+      "message": "PTAL Aurimas. There were a lot of old Mockito prebuilts that we seem to carry around, though nothing pre-4 works with Java 17 so I thought I\u0027d clean up a bit what we keep around.",
+      "revId": "b440143fd7aace5dec2a3752080e90a0a102aedc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
