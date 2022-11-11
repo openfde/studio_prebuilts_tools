@@ -16,6 +16,24 @@
       "message": "My main worry here is that there are Android.mk files that reference these prebuilts that aren\u0027t built in presubmit.  I don\u0027t think that would be caught by the build_test* builds.  Maybe a hacky CL in build/make/core/java_prebuilt_internal.mk that verifies the existence if input files that are not in OUT_DIR by using $(wildcard), put it in a topic with this CL, and then use go/abtd to run the build_test* builds in all downstream branches?",
       "revId": "d0bebd4228b8aed88835c5baa81638d08f880902",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a0b02d0_3a28222f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2022-11-11T00:49:09Z",
+      "side": 1,
+      "message": "Codesearch on master doesn\u0027t return any results for `lang:makefile` and a few different permutations of prebuilts/tools/common/m2 (both prebuilts/tools and common/m2), so I suspect that\u0027s actually pretty safe.\n\nUnsupported gradle builds inside the platform trees are a more likely failure point, but we should be able to push back on those at least somewhat.",
+      "parentUuid": "d2bcd32f_2a254979",
+      "revId": "d0bebd4228b8aed88835c5baa81638d08f880902",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
