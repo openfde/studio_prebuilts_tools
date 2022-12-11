@@ -165,6 +165,20 @@ java_import {
 }
 
 java_import {
+<<<<<<< HEAD   (ec0f85 Merge "Merge "perfetto: perform kallsyms parsing eagerly" am)
+=======
+    name: "mockito4-prebuilt-jar",
+    jars: ["repository/org/mockito/mockito-core/4.6.1/mockito-core-4.6.1.jar"],
+    sdk_version: "current",
+}
+
+java_import {
+    name: "objenesis-prebuilt-jar",
+    jars: ["repository/org/objenesis/objenesis/2.5/objenesis-2.5.jar"],
+}
+
+java_import {
+>>>>>>> BRANCH (a93f96 Use mockito-core 4.6.1 for Robolectric prebuilt am: 0e55388c)
     name: "truth-prebuilt-jar",
     jars: ["repository/com/google/truth/truth/1.0.1/truth-1.0.1.jar"],
     sdk_version: "current",
@@ -224,7 +238,11 @@ java_library_static {
     static_libs: [
         "byte-buddy-prebuilt-jar",
         "mockito4-prebuilt-jar",
+<<<<<<< HEAD   (ec0f85 Merge "Merge "perfetto: perform kallsyms parsing eagerly" am)
         "objenesis",
+=======
+        "objenesis-prebuilt-jar",
+>>>>>>> BRANCH (a93f96 Use mockito-core 4.6.1 for Robolectric prebuilt am: 0e55388c)
     ],
     sdk_version: "current",
 }
