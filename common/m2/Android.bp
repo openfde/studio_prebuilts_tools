@@ -428,6 +428,7 @@ java_import_host {
         "repository/com/google/dagger/dagger-producers/2.7/dagger-producers-2.7.jar",
     ],
 }
+<<<<<<< HEAD   (4ad234 Merge "Merge "Delete imports for m2 prebuilts with no remain)
 
 java_import_host {
     name: "jopt-simple-4.9",
@@ -440,3 +441,5 @@ java_import {
     jars: ["repository/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar"],
     sdk_version: "current",
 }
+=======
+>>>>>>> BRANCH (435642 Add remote prebuilt definitions am: 790b31d53f am: 851cc784b)
