@@ -34,6 +34,24 @@
       "parentUuid": "2c545262_01370efd",
       "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6d430ad_c49f56af",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-02-22T22:48:43Z",
+      "side": 1,
+      "message": "Restricted visibility is not a particularly good reason to add another copy of a library.",
+      "parentUuid": "ebd0fe7f_8e4031e9",
+      "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
