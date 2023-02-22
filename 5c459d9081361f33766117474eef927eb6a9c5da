@@ -88,6 +88,24 @@
       "parentUuid": "383ad311_d0d086d4",
       "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dda4e411_59588134",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2023-02-22T23:18:23Z",
+      "side": 1,
+      "message": "spdx tools-java has about 70+ compile dependencies, we have some in source but there are still quite many, currently the imported jars are just runtime deps I figured out for some needed functions in tools-java. I think for host tools like this it might be easier to maintain by importing them instead of having them in source.",
+      "parentUuid": "d643bbc7_dd8340ce",
+      "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
