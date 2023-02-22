@@ -70,6 +70,24 @@
       "parentUuid": "d6d430ad_c49f56af",
       "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d643bbc7_dd8340ce",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-02-22T23:00:41Z",
+      "side": 1,
+      "message": "One of the reasons that I have a watch on this project is to steer people away from downloading prebuilts like this, and over to the proper go/android3p method for importing 3p code.",
+      "parentUuid": "383ad311_d0d086d4",
+      "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
