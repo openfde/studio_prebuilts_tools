@@ -124,6 +124,24 @@
       "parentUuid": "dda4e411_59588134",
       "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b29d0d24_0e26b1c0",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1318142
+      },
+      "writtenOn": "2023-02-22T23:57:27Z",
+      "side": 1,
+      "message": "Thanks Dan for explaining this. I will abandon this CL and import source code in other CLs.",
+      "parentUuid": "5bba02b8_da7dd41b",
+      "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
