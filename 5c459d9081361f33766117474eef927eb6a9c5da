@@ -106,6 +106,24 @@
       "parentUuid": "d643bbc7_dd8340ce",
       "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bba02b8_da7dd41b",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-02-22T23:38:58Z",
+      "side": 1,
+      "message": "Easier to import, yes, almost definitely. That\u0027s not the only thing Android is optimizing for.\n\nIn general, if we have the source, you should be using the source instead of a prebuilt here (unless there\u0027s an extraordinarily good reason not to). Over time the expectation is for this directory to disappear.\n\nEven if you do import prebuilts, going through go/android3p to follow all the other import procedures is the right thing to do. We have a number of projects that are currently prebuilt jar projects in external/..., I expect largely due to compile-time complexities. I wouldn\u0027t be surprised to see a push to convert those to source over time, to comply with various supply chain and compliance requirements.",
+      "parentUuid": "dda4e411_59588134",
+      "revId": "5c459d9081361f33766117474eef927eb6a9c5da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
