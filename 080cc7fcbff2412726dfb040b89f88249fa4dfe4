@@ -16,6 +16,24 @@
       "message": "Inspired by the other projects in this git repository: clikt is licensed under Apache 2.0: https://github.com/ajalt/clikt/blob/master/LICENSE.txt; this CL should include that LICENSE (in the same directory as PREBUILT).\n\nOtherwise LGTM.",
       "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86a05512_ffb96386",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-06-21T07:58:52Z",
+      "side": 1,
+      "message": "Good catch. I also added the guava license which was lying around.",
+      "parentUuid": "809b3889_51564727",
+      "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
