@@ -52,6 +52,24 @@
       "parentUuid": "86a05512_ffb96386",
       "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e720c530_10e00500",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-06-21T08:24:15Z",
+      "side": 1,
+      "message": "In the `Android.bp` file.",
+      "parentUuid": "373850e1_2851bc82",
+      "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

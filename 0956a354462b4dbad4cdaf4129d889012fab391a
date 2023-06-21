@@ -22,6 +22,30 @@
       },
       "revId": "0956a354462b4dbad4cdaf4129d889012fab391a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8b0d030_a00b424d",
+        "filename": "common/m2/repository/com/github/ajalt/clikt/LICENSE.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-06-21T08:24:15Z",
+      "side": 1,
+      "message": "Doh. Done.",
+      "parentUuid": "2960f0d2_6b246fb2",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 15
+      },
+      "revId": "0956a354462b4dbad4cdaf4129d889012fab391a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
