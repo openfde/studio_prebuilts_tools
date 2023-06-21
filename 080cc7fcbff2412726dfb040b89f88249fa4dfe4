@@ -34,6 +34,24 @@
       "parentUuid": "809b3889_51564727",
       "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "373850e1_2851bc82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2023-06-21T08:08:36Z",
+      "side": 1,
+      "message": "I can\u0027t find any guava related changes in this CL?",
+      "parentUuid": "86a05512_ffb96386",
+      "revId": "080cc7fcbff2412726dfb040b89f88249fa4dfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
