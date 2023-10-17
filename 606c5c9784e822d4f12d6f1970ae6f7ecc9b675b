@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3757fdbe_b53939f0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-10-17T08:36:27Z",
+      "side": 1,
+      "message": "nit: allow -\u003e allows",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03f55606_a786d3ec",
+        "filename": "common/google-java-format/google-java-format",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-10-17T08:36:27Z",
+      "side": 1,
+      "message": "Is there some better way to get this path? Would there be an environment variable that you can use?",
+      "range": {
+        "startLine": 2,
+        "startChar": 9,
+        "endLine": 2,
+        "endChar": 48
+      },
+      "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c69f52a1_f9c37cde",
+        "filename": "common/google-java-format/google-java-format",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-10-17T08:36:27Z",
+      "side": 1,
+      "message": "This adds a bit to the maintenance burden when moving to newer Java versions, as it is an additional place to update that might easily get forgotten.\nCould we do something where we rely on the build system to set up the correct Java paths? Running `lunch` with a target would set up correctly. Maybe we can do something where we check if `$ANDROID_BUILD_TOP` is set and if not, run lunch and then this? There might be even a quicker way to set it up.",
+      "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
