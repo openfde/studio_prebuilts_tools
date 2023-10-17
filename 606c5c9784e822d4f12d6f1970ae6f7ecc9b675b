@@ -62,6 +62,24 @@
       "message": "This adds a bit to the maintenance burden when moving to newer Java versions, as it is an additional place to update that might easily get forgotten.\nCould we do something where we rely on the build system to set up the correct Java paths? Running `lunch` with a target would set up correctly. Maybe we can do something where we check if `$ANDROID_BUILD_TOP` is set and if not, run lunch and then this? There might be even a quicker way to set it up.",
       "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab58c0e7_fe57594a",
+        "filename": "common/google-java-format/google-java-format",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1881539
+      },
+      "writtenOn": "2023-10-17T22:46:36Z",
+      "side": 1,
+      "message": "\u003e Running lunch with a target would set up correctly.\n\nOh that right, I usually run `repo upload` in a different shell where I didn\u0027t sourced the `build/envsetup.sh` script. Let me try to invoke `repo upload` in a proper shell. We might not need this patch.\n\nIf this works, I personally don\u0027t need this patch anymore, but that might be good to print a warning if the java version is lower that some constant (for example 17) to warn people that the behavior of google-java-format is different depending on the java version. WDYT ?",
+      "parentUuid": "c69f52a1_f9c37cde",
+      "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
