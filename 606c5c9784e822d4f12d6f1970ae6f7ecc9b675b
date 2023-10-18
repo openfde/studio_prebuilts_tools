@@ -80,6 +80,24 @@
       "parentUuid": "c69f52a1_f9c37cde",
       "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "255d003e_2d003c33",
+        "filename": "common/google-java-format/google-java-format",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-10-18T09:01:05Z",
+      "side": 1,
+      "message": "Yes, a warning may be nice, we could have some Java version check similar to https://cs.android.com/android/_/android/platform/platform_testing/+/main:scripts/test-utils-script;l\u003d43;drc\u003dbf4bd4ceebf459fb3854db61ac90d4698054d581;bpv\u003d0;bpt\u003d0 but just to check if version is `\u003e\u003d 17`.",
+      "parentUuid": "ab58c0e7_fe57594a",
+      "revId": "606c5c9784e822d4f12d6f1970ae6f7ecc9b675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
