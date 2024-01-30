@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae85701a_68b68815",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-01-30T15:49:48Z",
+      "side": 0,
+      "message": "Can this directory be removed?",
+      "range": {
+        "startLine": 322,
+        "startChar": 9,
+        "endLine": 322,
+        "endChar": 47
+      },
+      "revId": "ce39c0404fbdd75b98baab251460e63e3e8630f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
