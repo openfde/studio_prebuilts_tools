@@ -16,6 +16,24 @@
       "message": "What version of Guava is used in Gradle?",
       "revId": "0771dd97185abe14b8455ed98975e6cae50b4043",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71cb6c01_75b45bf9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1887355
+      },
+      "writtenOn": "2024-01-30T16:14:18Z",
+      "side": 1,
+      "message": "I can\u0027t find guava in `libs.versions.toml`. From out directory I can see versions 31 and 32 present",
+      "parentUuid": "0b783286_6f1b5c41",
+      "revId": "0771dd97185abe14b8455ed98975e6cae50b4043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
