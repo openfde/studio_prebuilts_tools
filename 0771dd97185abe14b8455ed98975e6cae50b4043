@@ -34,6 +34,24 @@
       "parentUuid": "0b783286_6f1b5c41",
       "revId": "0771dd97185abe14b8455ed98975e6cae50b4043",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e05b2ed_2bc9cd7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-01-30T16:16:09Z",
+      "side": 1,
+      "message": "Ack. It\u0027s probably brought in through the Android lint dependency. It might be that the script we use to update Android lint in AOSP is not correctly picking up those dependencies.",
+      "parentUuid": "71cb6c01_75b45bf9",
+      "revId": "0771dd97185abe14b8455ed98975e6cae50b4043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
