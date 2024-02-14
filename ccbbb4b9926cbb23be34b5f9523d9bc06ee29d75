@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17fe4f83_df055167",
+        "filename": "common/m2/robolectric.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2024-02-14T23:46:15Z",
+      "side": 1,
+      "message": "nit: formatting",
+      "revId": "ccbbb4b9926cbb23be34b5f9523d9bc06ee29d75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
