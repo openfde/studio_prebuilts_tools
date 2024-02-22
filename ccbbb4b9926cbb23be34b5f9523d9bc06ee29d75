@@ -16,6 +16,24 @@
       "message": "nit: formatting",
       "revId": "ccbbb4b9926cbb23be34b5f9523d9bc06ee29d75",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "557c4fe6_edca5bcf",
+        "filename": "common/m2/robolectric.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1959907
+      },
+      "writtenOn": "2024-02-22T17:48:30Z",
+      "side": 1,
+      "message": "Since eventually we still want to zip the \"$(genDir)/sqlite-native\" by \"$(location soong_zip) -o $(out) -C $$D -D $$D\"\nMaybe I could try creating another varible for the \"sqlite4java\" location.",
+      "parentUuid": "17fe4f83_df055167",
+      "revId": "ccbbb4b9926cbb23be34b5f9523d9bc06ee29d75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
