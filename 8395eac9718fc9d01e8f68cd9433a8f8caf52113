@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef8be028_6711cd95",
+        "filename": "common/m2/robolectric.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2024-03-05T21:26:49Z",
+      "side": 1,
+      "message": "this should have been a mkdir -p to make all the dirs recursively, and the lines still need split on every `\u0026\u0026`",
+      "revId": "8395eac9718fc9d01e8f68cd9433a8f8caf52113",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
