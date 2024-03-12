@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "48076c3b_15c39997",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2024-03-12T15:24:23Z",
+      "side": 1,
+      "message": "Shai,\n\nCan we make those changes in the separate cl\u0027s. I want this CL to be no-op with what we have in the continuoius testing already.\n\nAfter this CL is merged I would recommend to make this changes.",
+      "parentUuid": "15b01bda_3225b092",
+      "revId": "12eb3007aa7aa4b53c0e0c6539aaa116898c6d34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "058160b1_d67cb81c",
         "filename": "linux-x86_64/perfetto/configs/trace_config_boot_time.textproto",
         "patchSetId": 2
@@ -78,6 +96,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "02b15e8c_b9f527e3",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_boot_time.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2024-03-12T15:24:23Z",
+      "side": 1,
+      "message": "Can we make those changes in the separate cl\u0027s after this one is merged and used in CI?",
+      "parentUuid": "058160b1_d67cb81c",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 45
+      },
+      "revId": "12eb3007aa7aa4b53c0e0c6539aaa116898c6d34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b73e3045_a3197854",
         "filename": "linux-x86_64/perfetto/configs/trace_config_post_boot.textproto",
         "patchSetId": 2
@@ -89,6 +131,30 @@
       "writtenOn": "2024-03-12T12:07:43Z",
       "side": 1,
       "message": "Same as above (add this line)\n\n```\n            ftrace_events: \"f2fs/f2fs_write_end\"\n```",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 45
+      },
+      "revId": "12eb3007aa7aa4b53c0e0c6539aaa116898c6d34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8712c19_f2efa66f",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_post_boot.textproto",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2024-03-12T15:24:23Z",
+      "side": 1,
+      "message": "See my comment above.",
+      "parentUuid": "b73e3045_a3197854",
       "range": {
         "startLine": 62,
         "startChar": 0,
