@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac58b784_d2e7278a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2024-03-18T18:08:44Z",
+      "side": 1,
+      "message": "Thanks! Keep in mind this is not the actual config used internally (there\u0027s a different repo, Gopi will know)",
+      "revId": "abe3d807c0922b4164cbb73e25f81fbfb90ca840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
