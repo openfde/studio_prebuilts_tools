@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a1c13ca_116cefee",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2024-03-18T23:38:55Z",
+      "side": 1,
+      "message": "Can you use this through `grpc-java-netty-shaded` instead of adding visibility here?",
+      "revId": "03d9ed02b41f9017f45585c8187720d80ece21de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
