@@ -16,6 +16,24 @@
       "message": "Can you use this through `grpc-java-netty-shaded` instead of adding visibility here?",
       "revId": "03d9ed02b41f9017f45585c8187720d80ece21de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5715c401_cbcbde81",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2024-03-20T15:17:55Z",
+      "side": 1,
+      "message": "Yep that looks like it will - sorry didn\u0027t see that one.",
+      "parentUuid": "2a1c13ca_116cefee",
+      "revId": "03d9ed02b41f9017f45585c8187720d80ece21de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
