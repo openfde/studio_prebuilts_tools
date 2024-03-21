@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a414b647_a1c596e6",
+        "filename": "linux-x86_64/perfetto/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2024-03-21T17:58:05Z",
+      "side": 1,
+      "message": "Missing end quotes which is causing the failure.",
+      "range": {
+        "startLine": 26,
+        "startChar": 4,
+        "endLine": 26,
+        "endChar": 42
+      },
+      "revId": "63cc0212a14506c4b78d598cac351c3759cf0886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
