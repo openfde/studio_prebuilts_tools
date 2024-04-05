@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5c1af32_ae5e09b7",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_post_boot.textproto",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2024-04-05T12:27:56Z",
+      "side": 1,
+      "message": "I\u0027d use buffer 1 (which is super-big already) for this and avoid another ringbuffer",
+      "range": {
+        "startLine": 44,
+        "startChar": 0,
+        "endLine": 44,
+        "endChar": 20
+      },
+      "revId": "36901838769c0d443b1f9488ad2dc1449ef5af3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
