@@ -22,6 +22,30 @@
       },
       "revId": "7dcd1182e6802196816224a03093bd72f8cf4c16",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e136d97_234beb33",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2024-04-08T21:22:31Z",
+      "side": 1,
+      "message": "It\u0027s complaining about blocks completely unrelated to `javax-annotation` so I chose to leave it alone for fear of getting pinged about some random bug in 3 years : - P",
+      "parentUuid": "3e0e97fe_8e5b3f2d",
+      "range": {
+        "startLine": 0,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "7dcd1182e6802196816224a03093bd72f8cf4c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
