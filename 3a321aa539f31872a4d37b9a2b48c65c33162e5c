@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1432a1f_f462db8c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2024-04-09T12:05:09Z",
+      "side": 1,
+      "message": "LGTM, that said:\n```\n  throttle_rss_stat: true\n  disable_generic_events: true\n  compact_sched { enabled: true }\n```\n\nshould be reinstated and I would expect they improve performance rather than degrade it.",
+      "revId": "3a321aa539f31872a4d37b9a2b48c65c33162e5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
