@@ -16,6 +16,24 @@
       "message": "Sorry but why are we doing this? I\u0027m not convinced this is the right thing to do: readding Gopi for thoughts on how this would affect existing tests collecting traces with this config.",
       "revId": "6266dce60b81be5103449823521fad3797ef2763",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbacfe0d_41677677",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2055457
+      },
+      "writtenOn": "2024-04-22T16:47:49Z",
+      "side": 1,
+      "message": "Thanks for asking. We are using the this proto only for power tests. The initial proto file was added as part of the POC. Now, the perf wants to use the proto which collects additional details with the same power rails. This config proto is used by tests only in https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:vendor/google_testing/integration/tests/scenarios/tests/configs/power/",
+      "parentUuid": "77455dbc_a86502c2",
+      "revId": "6266dce60b81be5103449823521fad3797ef2763",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
