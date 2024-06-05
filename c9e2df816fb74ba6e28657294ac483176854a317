@@ -16,6 +16,24 @@
       "message": "Please add visibility too\n\nvisibility: [\"//packages/apps/Dialer\"]",
       "revId": "c9e2df816fb74ba6e28657294ac483176854a317",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "408fbe9a_4bb71635",
+        "filename": "common/m2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1311067
+      },
+      "writtenOn": "2024-06-05T02:52:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f8c0776_ab16cdd8",
+      "revId": "c9e2df816fb74ba6e28657294ac483176854a317",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
