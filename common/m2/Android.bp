@@ -163,6 +163,17 @@ license {
 }
 
 license {
+    name: "m2_checker_qual_jar_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-MIT",
+    ],
+    license_text: [
+        "repository/org/checkerframework/checker-qual/LICENSE"
+    ],
+}
+
+license {
     name: "m2_jna_3.4.0_license",
     visibility: [":__subpackages__"],
     license_kinds: [
@@ -505,6 +516,7 @@ java_import {
     name: "checker-qual",
     jars: ["repository/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar"],
     host_supported: true,
+    licenses: ["m2_checker_qual_jar_license"],
 }
 
 java_import_host {
@@ -608,4 +620,5 @@ java_import {
             enabled: true,
         },
     },
+    licenses: ["m2_javax_annotation_license"],
 }
