@@ -1,0 +1,4 @@
+java_import_host {
+  name: "dackka",
+  jars: ["dackka-1.6.1-all"],
+}
