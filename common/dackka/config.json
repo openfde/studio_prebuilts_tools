@@ -1,0 +1,9 @@
+{
+  "pluginsConfiguration": [
+    {
+      "fqPluginName": "com.google.devsite.DevsitePlugin",
+      "serializationFormat": "JSON",
+      "values": "{ \"projectPath\": \"androidx\", \"javaDocsPath\": \"\", \"kotlinDocsPath\": \"kotlin\", \"annotationsNotToDisplay\": [ \"java.lang.Override\", \"kotlin.ParameterName\" ] }"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+java_import_host {
+  name: "dackka-jar",
+  jars: ["dackka-1.6.1-all.jar"],
+}
+
+java_binary_host {
+  name: "dackka",
+  static_libs: [
+    "dackka-jar",
+  ],
+}
