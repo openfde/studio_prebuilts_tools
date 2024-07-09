@@ -31,3 +31,58 @@ filegroup {
         "configs/long_trace_binder_config.textproto",
     ],
 }
+
+filegroup {
+    name: "trace_config_detailed_textproto",
+    srcs: ["configs/trace_config_detailed.textproto"],
+}
+
+filegroup {
+    name: "long_trace_config_textproto",
+    srcs: ["configs/long_trace_config.textproto"],
+}
+
+filegroup {
+    name: "long_trace_binder_config_textproto",
+    srcs: ["configs/long_trace_binder_config.textproto"],
+}
+
+filegroup {
+    name: "trace_config_textproto",
+    srcs: ["configs/trace_config.textproto"],
+}
+
+filegroup {
+    name: "trace_config_experimental_textproto",
+    srcs: ["configs/trace_config_experimental.textproto"],
+}
+
+filegroup {
+    name: "trace_config_multi_user_cuj_tests_textproto",
+    srcs: ["configs/trace_config_multi_user_cuj_tests.textproto"],
+}
+
+filegroup {
+    name: "trace_config_detailed_heapdump_textproto",
+    srcs: ["configs/trace_config_detailed_heapdump.textproto"],
+}
+
+filegroup {
+    name: "trace_config_post_boot_textproto",
+    srcs: ["configs/trace_config_post_boot.textproto"],
+}
+
+filegroup {
+    name: "trace_config_power_textproto",
+    srcs: ["configs/trace_config_power.textproto"],
+}
+
+filegroup {
+    name: "trace_config_boot_time_textproto",
+    srcs: ["configs/trace_config_boot_time.textproto"],
+}
+
+filegroup {
+    name: "trace_config_boot_time_stop_textproto",
+    srcs: ["configs/trace_config_boot_time_stop.textproto"],
+}
