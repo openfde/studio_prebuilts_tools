@@ -3,7 +3,7 @@
   <parent>
     <artifactId>byte-buddy-parent</artifactId>
     <groupId>net.bytebuddy</groupId>
-    <version>1.12.10</version>
+    <version>1.14.18</version>
   </parent>
   <modelVersion>4.0.0</modelVersion>
   <artifactId>byte-buddy</artifactId>
@@ -17,6 +17,20 @@
         <directory>src/main/resources</directory>
       </resource>
     </resources>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <artifactId>maven-javadoc-plugin</artifactId>
+          <version>${version.plugin.javadoc}</version>
+          <configuration>
+            <includeDependencySources>true</includeDependencySources>
+            <dependencySourceIncludes>
+              <dependencySourceInclude>${project.groupId}:byte-buddy-dep</dependencySourceInclude>
+            </dependencySourceIncludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <plugins>
       <plugin>
         <groupId>org.pitest</groupId>
@@ -53,14 +67,14 @@
             <goals>
               <goal>manifest</goal>
             </goals>
+            <configuration>
+              <instructions>
+                <Multi-Release>true</Multi-Release>
+                <Export-Package>${packages.list.external}</Export-Package>
+              </instructions>
+            </configuration>
           </execution>
         </executions>
-        <configuration>
-          <instructions>
-            <Multi-Release>true</Multi-Release>
-            <Export-Package>${packages.list.external}</Export-Package>
-          </instructions>
-        </configuration>
       </plugin>
       <plugin>
         <groupId>codes.rafael.modulemaker</groupId>
@@ -72,6 +86,21 @@
             <goals>
               <goal>inject-module</goal>
             </goals>
+            <configuration>
+              <skip>${modulemaker.skip}</skip>
+              <name>${project.groupId}</name>
+              <version>${project.version}</version>
+              <multirelease>true</multirelease>
+              <packages>${packages.list.external},${packages.list.internal}</packages>
+              <exports>${packages.list.external}</exports>
+              <static-requires>java.instrument,
+                                java.management,
+                                jdk.unsupported,
+                                net.bytebuddy.agent,
+                                com.sun.jna,
+                                com.sun.jna.platform</static-requires>
+              <main-class>net.bytebuddy.build.Plugin$Engine$Default</main-class>
+            </configuration>
           </execution>
         </executions>
         <dependencies>
@@ -81,19 +110,6 @@
             <version>${version.asm}</version>
           </dependency>
         </dependencies>
-        <configuration>
-          <name>net.bytebuddy</name>
-          <version>${project.version}</version>
-          <multirelease>true</multirelease>
-          <packages>${packages.list.external},${packages.list.internal}</packages>
-          <exports>${packages.list.external}</exports>
-          <static-requires>java.instrument,
-                        java.management,
-                        jdk.unsupported,
-                        net.bytebuddy.agent,
-                        com.sun.jna,
-                        com.sun.jna.platform</static-requires>
-        </configuration>
       </plugin>
     </plugins>
   </build>
@@ -104,7 +120,7 @@
         <plugins>
           <plugin>
             <artifactId>maven-source-plugin</artifactId>
-            <version>3.0.1</version>
+            <version>3.2.1</version>
             <executions>
               <execution>
                 <goals>
@@ -119,41 +135,6 @@
               <skipSource>true</skipSource>
             </configuration>
           </plugin>
-          <plugin>
-            <artifactId>maven-javadoc-plugin</artifactId>
-            <version>3.3.1</version>
-            <executions>
-              <execution>
-                <goals>
-                  <goal>jar</goal>
-                </goals>
-                <configuration>
-                  <includeDependencySources>true</includeDependencySources>
-                  <dependencySourceIncludes>
-                    <dependencySourceInclude>net.bytebuddy:byte-buddy-dep</dependencySourceInclude>
-                  </dependencySourceIncludes>
-                  <source>1.5</source>
-                  <detectJavaApiLink>true</detectJavaApiLink>
-                  <links>
-                    <link>https://asm.ow2.io/javadoc</link>
-                    <link>https://javadoc.io/doc/net.java.dev.jna/jna/latest</link>
-                  </links>
-                </configuration>
-              </execution>
-            </executions>
-            <configuration>
-              <includeDependencySources>true</includeDependencySources>
-              <dependencySourceIncludes>
-                <dependencySourceInclude>net.bytebuddy:byte-buddy-dep</dependencySourceInclude>
-              </dependencySourceIncludes>
-              <source>1.5</source>
-              <detectJavaApiLink>true</detectJavaApiLink>
-              <links>
-                <link>https://asm.ow2.io/javadoc</link>
-                <link>https://javadoc.io/doc/net.java.dev.jna/jna/latest</link>
-              </links>
-            </configuration>
-          </plugin>
         </plugins>
       </build>
     </profile>
@@ -163,7 +144,7 @@
         <plugins>
           <plugin>
             <artifactId>maven-shade-plugin</artifactId>
-            <version>3.3.0</version>
+            <version>3.5.2</version>
             <executions>
               <execution>
                 <phase>package</phase>
@@ -186,6 +167,7 @@
                       <artifact>net.bytebuddy:byte-buddy-dep:*</artifact>
                       <excludes>
                         <exclude>META-INF/MANIFEST.MF</exclude>
+                        <exclude>META-INF/maven/**</exclude>
                       </excludes>
                     </filter>
                     <filter>
@@ -232,13 +214,13 @@
               <dependency>
                 <groupId>org.ow2.asm</groupId>
                 <artifactId>asm</artifactId>
-                <version>9.3</version>
+                <version>9.7</version>
                 <scope>compile</scope>
               </dependency>
               <dependency>
                 <groupId>org.ow2.asm</groupId>
                 <artifactId>asm-commons</artifactId>
-                <version>9.3</version>
+                <version>9.7</version>
                 <scope>compile</scope>
               </dependency>
             </dependencies>
@@ -334,13 +316,13 @@
     <dependency>
       <groupId>net.java.dev.jna</groupId>
       <artifactId>jna</artifactId>
-      <version>5.8.0</version>
+      <version>5.12.1</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>net.java.dev.jna</groupId>
       <artifactId>jna-platform</artifactId>
-      <version>5.8.0</version>
+      <version>5.12.1</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
@@ -357,6 +339,7 @@
     </dependency>
   </dependencies>
   <properties>
+    <japicmp.skip>true</japicmp.skip>
     <packages.list.external>net.bytebuddy,
             net.bytebuddy.agent.builder,
             net.bytebuddy.asm,
