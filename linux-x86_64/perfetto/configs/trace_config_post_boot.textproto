@@ -123,6 +123,25 @@ data_sources: {
         }
     }
 }
+data_sources: {
+    config {
+        name: "linux.perf"
+        perf_event_config {
+            timebase {
+                # Sample at 100 Hz (change this as needed)
+                frequency: 100
+                timestamp_clock: PERF_CLOCK_BOOTTIME
+            }
+            callstack_sampling {
+                scope {
+                    # Only sample system_server
+                    # (change this or add more targets as needed)
+                    target_cmdline: "system_server"
+                }
+            }
+        }
+    }
+}
 # 40s trace, but can be stopped prematurely via `adb shell pkill perfetto`.
 write_into_file: true
 duration_ms: 241000
