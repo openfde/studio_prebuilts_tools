@@ -22,6 +22,30 @@
       },
       "revId": "6955284c41254fa3b24257a17fb56153ee21922d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "388ad0fa_678d423d",
+        "filename": "linux-x86_64/perfetto/configs/trace_config_detailed.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1896186
+      },
+      "writtenOn": "2024-09-10T15:35:30Z",
+      "side": 1,
+      "message": "Yes, we do. There are other producers that export a \"track_event\" data source, but they might be frozen/unresponsive and introduce problems for tests.",
+      "parentUuid": "8c7d1545_43e347d9",
+      "range": {
+        "startLine": 50,
+        "startChar": 2,
+        "endLine": 50,
+        "endChar": 57
+      },
+      "revId": "6955284c41254fa3b24257a17fb56153ee21922d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
