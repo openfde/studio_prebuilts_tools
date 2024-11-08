@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afcbe02a_fd6bd920",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-08T16:27:21Z",
+      "side": 1,
+      "message": "I\u0027m not as familiar with these prebuilts beyond what was required for KMS support in apksigner. @jdesprez@google.com, would you be able to review this, or could you recommend someone that could? Thanks!",
+      "revId": "a47901f4bf3ab70e85e3a19380e75283bf8d19e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
