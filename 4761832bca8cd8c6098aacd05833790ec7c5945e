@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "987a0da6_0c28723e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1987605
+      },
+      "writtenOn": "2024-12-03T21:04:22Z",
+      "side": 1,
+      "message": "This is the build from which the trace processor shell was taken from - 12671934",
+      "revId": "4761832bca8cd8c6098aacd05833790ec7c5945e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
