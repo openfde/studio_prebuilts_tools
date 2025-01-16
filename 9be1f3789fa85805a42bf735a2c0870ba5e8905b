@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a635cfc_8009ff60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2025-01-16T11:53:55Z",
+      "side": 1,
+      "message": "I checked and the `NOTICE` file being removed here is identical to the one in `prebuilts/sdk`.",
+      "revId": "9be1f3789fa85805a42bf735a2c0870ba5e8905b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
