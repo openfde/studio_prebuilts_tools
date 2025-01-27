@@ -31,7 +31,12 @@ filegroup {
         "configs/trace_config_boot_time_stop.textproto",
         "configs/long_trace_config.textproto",
         "configs/long_trace_binder_config.textproto",
+<<<<<<< PATCH SET (f151b2 Import the summary spec file for Android)
+        "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+||||||| BASE
+=======
         "configs/trace_config_adservices.textproto",
+>>>>>>> BASE      (10fa07 Merge "Adding config trace_config_adservices.textproto which)
     ],
 }
 
@@ -91,6 +96,12 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+<<<<<<< PATCH SET (f151b2 Import the summary spec file for Android)
+    name: "memory_per_process-avg_rss_and_swap.textproto",
+    src: "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+||||||| BASE
+=======
     name: "trace_config_adservices.textproto",
     src: "configs/trace_config_adservices.textproto",
+>>>>>>> BASE      (10fa07 Merge "Adding config trace_config_adservices.textproto which)
 }
