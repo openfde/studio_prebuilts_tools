@@ -16,6 +16,24 @@
       "message": "Why do we need a separate config for this? Can the delta be merged into the _detailed config?",
       "revId": "da58a240a40d443750de75646947b559c678b6fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c2c49a7_b2da4ed1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3486084
+      },
+      "writtenOn": "2025-01-27T22:54:42Z",
+      "side": 1,
+      "message": "Thanks for reviewing! Yes checked with the relevant teams about this, currently there is no way to do this.",
+      "parentUuid": "09cc9d9b_9e5f7e52",
+      "revId": "da58a240a40d443750de75646947b559c678b6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
