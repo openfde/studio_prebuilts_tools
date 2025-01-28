@@ -95,8 +95,12 @@ prebuilt_etc {
     name: "trace_config_adservices.textproto",
     src: "configs/trace_config_adservices.textproto",
 }
+<<<<<<< PATCH SET (7333a3 Adding config trace_config_adservices.textproto which will b)
+||||||| BASE
+=======
 
 prebuilt_etc {
     name: "trace_config_oom.textproto",
     src: "configs/trace_config_oom.textproto",
 }
+>>>>>>> BASE      (4f977d Merge "Add host support for mockito-robolectric-prebuilt" in)
