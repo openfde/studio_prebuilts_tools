@@ -52,6 +52,24 @@
       "parentUuid": "5c2c49a7_b2da4ed1",
       "revId": "da58a240a40d443750de75646947b559c678b6fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3980b15d_9917699e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3486084
+      },
+      "writtenOn": "2025-01-28T12:44:25Z",
+      "side": 1,
+      "message": "Yes same as http://ag/31339893. Added the merged in",
+      "parentUuid": "69de2b54_a1d5ba94",
+      "revId": "da58a240a40d443750de75646947b559c678b6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
