@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5692474a_36778485",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2025-01-29T19:02:15Z",
+      "side": 1,
+      "message": "Can you change the folder name metrics-v2 -\u003e metrics-v2-summary-specs ?",
+      "revId": "23294558de8f94a26f3bb41c470c716f7779fa38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
