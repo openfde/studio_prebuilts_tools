@@ -46,6 +46,30 @@
       },
       "revId": "4f23c6cf2369e98a3c5c7b006d8546c027c5b251",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65c0b221_6835c591",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+        "patchSetId": 11
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-04T21:41:25Z",
+      "side": 1,
+      "message": "Thanks! It works in my local by using the latest TP https://android-build.corp.google.com/build_explorer/artifacts_list/13008698/sdk-trunk_staging-userdebug/latest/",
+      "parentUuid": "107df8d9_ea3ee400",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 28,
+        "endChar": 5
+      },
+      "revId": "4f23c6cf2369e98a3c5c7b006d8546c027c5b251",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
