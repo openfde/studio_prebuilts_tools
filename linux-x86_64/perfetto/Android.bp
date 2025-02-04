@@ -33,6 +33,9 @@ filegroup {
         "configs/long_trace_config.textproto",
         "configs/long_trace_binder_config.textproto",
         "configs/trace_config_adservices.textproto",
+        "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+        "metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
     ],
 }
 
@@ -92,11 +95,23 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "trace_config_adservices.textproto",
-    src: "configs/trace_config_adservices.textproto",
+    name: "memory_per_process-avg_rss_and_swap.textproto",
+    src: "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
 }
 
 prebuilt_etc {
+<<<<<<< PATCH SET (453a98 Import the summary spec file for Android)
+    name: "memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+    src: "metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+}
+
+prebuilt_etc {
+    name: "sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+    src: "metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+}
+||||||| BASE
+=======
     name: "trace_config_oom.textproto",
     src: "configs/trace_config_oom.textproto",
 }
+>>>>>>> BASE      (4f977d Merge "Add host support for mockito-robolectric-prebuilt" in)
