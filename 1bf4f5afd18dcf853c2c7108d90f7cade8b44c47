@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d72bb01a_c43da935",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "patchSetId": 16
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2025-02-06T18:48:38Z",
+      "side": 1,
+      "message": "\"memory_per_process_per_cuj-avg_rss_and_swap\"\n\nChange the file name as well.",
+      "range": {
+        "startLine": 16,
+        "startChar": 7,
+        "endLine": 16,
+        "endChar": 33
+      },
+      "revId": "1bf4f5afd18dcf853c2c7108d90f7cade8b44c47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
