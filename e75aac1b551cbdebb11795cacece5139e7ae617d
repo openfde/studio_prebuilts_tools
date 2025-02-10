@@ -18,6 +18,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3adec7e6_47e1924c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-10T19:56:19Z",
+      "side": 1,
+      "message": "Sure. It comes from aosp-main/13008698.",
+      "parentUuid": "68c51cec_5af9f69b",
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db9f70fd_d3618274",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-10T19:56:19Z",
+      "side": 1,
+      "message": "Updated. It comed from trace_process_shell: aosp-main/13008698.",
+      "parentUuid": "68c51cec_5af9f69b",
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ca4c6a0c_9a15065a",
@@ -43,6 +79,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a48ba524_faa493b9",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-10T19:56:19Z",
+      "side": 1,
+      "message": "I\u0027m not familiar about the summary spec content meaning. I copied it from https://cs.android.com/android/platform/superproject/main/+/main:external/perfetto/protos/perfetto/summary/v2_metric.proto;drc\u003d298d4faca91632c328206fac1cef2e853bdd44e2;l\u003d81",
+      "parentUuid": "ca4c6a0c_9a15065a",
+      "range": {
+        "startLine": 29,
+        "startChar": 27,
+        "endLine": 29,
+        "endChar": 36
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1fa3b285_8eb14981",
         "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
         "patchSetId": 17
@@ -54,6 +114,30 @@
       "writtenOn": "2025-02-10T11:16:25Z",
       "side": 1,
       "message": "Do you need to check this in?",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 48
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "229c4371_a8f0b17d",
+        "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-10T19:56:19Z",
+      "side": 1,
+      "message": "As discussed with mayzner@, during the Perfetto to Crystalball metric conversion, we use the ID (e.g., sum_foo_cpu_time_during_baz) as a prefix to clarify the query\u0027s meaning. The new ID combines the original ID with its corresponding value.",
+      "parentUuid": "1fa3b285_8eb14981",
       "range": {
         "startLine": 16,
         "startChar": 0,
