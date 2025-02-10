@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68c51cec_5af9f69b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-02-10T11:16:25Z",
+      "side": 1,
+      "message": "Thanks! Could you please update the commit message indicating which build ID the trace_processor_shell binary is coming from?",
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca4c6a0c_9a15065a",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-02-10T11:16:25Z",
+      "side": 1,
+      "message": "What are you trying to match here? Are there slices produced with this convention?",
+      "range": {
+        "startLine": 29,
+        "startChar": 27,
+        "endLine": 29,
+        "endChar": 36
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fa3b285_8eb14981",
+        "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-02-10T11:16:25Z",
+      "side": 1,
+      "message": "Do you need to check this in?",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 48
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
