@@ -127,6 +127,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b7b7d437_0c8f6593",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-11T19:55:15Z",
+      "side": 1,
+      "message": "Honestly, there are three summary spec files but only `memory_per_process-avg_rss_and_swap.textproto` works. I will have another change to correct the rest two files later. I\u0027ve updted the command result in b/391411270#comment15 using the latest trace_processor_shell from aosp-main-13045219. I need the help from Anna and Lalit to correct it.",
+      "parentUuid": "11dcde55_cb991951",
+      "range": {
+        "startLine": 29,
+        "startChar": 27,
+        "endLine": 29,
+        "endChar": 36
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1fa3b285_8eb14981",
         "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
         "patchSetId": 17
@@ -186,6 +210,30 @@
       "side": 1,
       "message": "What I meant is, this seems like a dummy metric definition, why do we need to check it in?",
       "parentUuid": "229c4371_a8f0b17d",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 48
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac148ec5_9b48b73f",
+        "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-11T19:55:15Z",
+      "side": 1,
+      "message": "Since this one doesn\u0027t work at this moment, I will remove it until I correct it with Lalit.",
+      "parentUuid": "059c4214_b857eb41",
       "range": {
         "startLine": 16,
         "startChar": 0,
