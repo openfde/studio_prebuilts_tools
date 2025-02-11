@@ -103,6 +103,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "11dcde55_cb991951",
+        "filename": "linux-x86_64/perfetto/metrics-v2/memory_per_process_and_cuj-avg_rss_and_swap.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-02-11T14:54:24Z",
+      "side": 1,
+      "message": "Sure, but what is this code meant to do? Have you tested it works?",
+      "parentUuid": "a48ba524_faa493b9",
+      "range": {
+        "startLine": 29,
+        "startChar": 27,
+        "endLine": 29,
+        "endChar": 36
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1fa3b285_8eb14981",
         "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
         "patchSetId": 17
@@ -138,6 +162,30 @@
       "side": 1,
       "message": "As discussed with mayzner@, during the Perfetto to Crystalball metric conversion, we use the ID (e.g., sum_foo_cpu_time_during_baz) as a prefix to clarify the query\u0027s meaning. The new ID combines the original ID with its corresponding value.",
       "parentUuid": "1fa3b285_8eb14981",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 48
+      },
+      "revId": "e75aac1b551cbdebb11795cacece5139e7ae617d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "059c4214_b857eb41",
+        "filename": "linux-x86_64/perfetto/metrics-v2/sum_foo_cpu_time_during_baz-sum_cpu_time.textproto",
+        "patchSetId": 17
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-02-11T14:54:24Z",
+      "side": 1,
+      "message": "What I meant is, this seems like a dummy metric definition, why do we need to check it in?",
+      "parentUuid": "229c4371_a8f0b17d",
       "range": {
         "startLine": 16,
         "startChar": 0,
