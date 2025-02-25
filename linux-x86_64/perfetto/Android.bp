@@ -34,6 +34,8 @@ filegroup {
         "configs/long_trace_binder_config.textproto",
         "configs/trace_config_adservices.textproto",
         "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+        "metrics-v2/duration_per_process-dur_sum.textproto",
+        "metrics-v2/duration_per_thread-dur_sum.textproto",
     ],
 }
 
@@ -105,4 +107,14 @@ prebuilt_etc {
 prebuilt_etc {
     name: "memory_per_process-avg_rss_and_swap.textproto",
     src: "metrics-v2/memory_per_process-avg_rss_and_swap.textproto",
+}
+
+prebuilt_etc {
+    name: "memory_per_process-avg_rss_and_swap.textproto",
+    src: "metrics-v2/duration_per_process-dur_sum.textproto",
+}
+
+prebuilt_etc {
+    name: "memory_per_process-avg_rss_and_swap.textproto",
+    src: "metrics-v2/duration_per_thread-dur_sum.textproto",
 }
