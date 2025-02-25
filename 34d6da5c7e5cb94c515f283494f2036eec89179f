@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e20778d8_4ca09dd9",
+        "filename": "linux-x86_64/perfetto/metrics-v2/duration_per_process-dur_sum.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1947781
+      },
+      "writtenOn": "2025-02-25T21:20:29Z",
+      "side": 1,
+      "message": "it\u0027s a total runtime per slice for systemui process. The name of the proto should also be changed to reflect this change",
+      "range": {
+        "startLine": 16,
+        "startChar": 7,
+        "endLine": 16,
+        "endChar": 35
+      },
+      "revId": "34d6da5c7e5cb94c515f283494f2036eec89179f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94d8d836_a6879ecc",
+        "filename": "linux-x86_64/perfetto/metrics-v2/duration_per_process-dur_sum.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1947781
+      },
+      "writtenOn": "2025-02-25T21:20:29Z",
+      "side": 1,
+      "message": "I would change the name to `total_runtime` or sth like that",
+      "range": {
+        "startLine": 18,
+        "startChar": 10,
+        "endLine": 18,
+        "endChar": 17
+      },
+      "revId": "34d6da5c7e5cb94c515f283494f2036eec89179f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebbeb311_c7983b89",
+        "filename": "linux-x86_64/perfetto/metrics-v2/duration_per_process-dur_sum.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1947781
+      },
+      "writtenOn": "2025-02-25T21:20:29Z",
+      "side": 1,
+      "message": "Id is not needed here",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 32
+      },
+      "revId": "34d6da5c7e5cb94c515f283494f2036eec89179f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67959f0e_a530f231",
+        "filename": "linux-x86_64/perfetto/metrics-v2/duration_per_process-dur_sum.textproto",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1947781
+      },
+      "writtenOn": "2025-02-25T21:20:29Z",
+      "side": 1,
+      "message": "This is not needed, I think. We filtered those before so everything has the same process_name",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 53
+      },
+      "revId": "34d6da5c7e5cb94c515f283494f2036eec89179f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
