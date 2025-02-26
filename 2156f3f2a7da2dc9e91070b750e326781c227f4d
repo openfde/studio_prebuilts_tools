@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "857914a3_b2ea2687",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "Not necessary if you remove use of select_columns",
+      "range": {
+        "startLine": 21,
+        "startChar": 4,
+        "endLine": 21,
+        "endChar": 15
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62d63b96_70015b2a",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "Not necessary.",
+      "range": {
+        "startLine": 24,
+        "startChar": 7,
+        "endLine": 26,
+        "endChar": 51
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0f2d765_27465e08",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "Not necessary.",
+      "range": {
+        "startLine": 35,
+        "startChar": 5,
+        "endLine": 38,
+        "endChar": 0
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7719f9c_38951ef7",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "This doesn\u0027t make sense honestly. Having a group by for thread name, process name and slice name and then just selecting slice_name as a dimension is going to lead to some nonsensical results.",
+      "range": {
+        "startLine": 16,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 26
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c81a15a_f95d5764",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "As above.",
+      "range": {
+        "startLine": 21,
+        "startChar": 18,
+        "endLine": 28,
+        "endChar": 53
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ace3fdd3_a291aa89",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T22:34:21Z",
+      "side": 1,
+      "message": "as bove.",
+      "range": {
+        "startLine": 39,
+        "startChar": 5,
+        "endLine": 43,
+        "endChar": 52
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
