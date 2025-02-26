@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f234b24b_f0aedb2c",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T23:25:26Z",
+      "side": 1,
+      "message": "Discussed with Anna, if this is waht the explore page gave you fine.",
+      "parentUuid": "857914a3_b2ea2687",
+      "range": {
+        "startLine": 21,
+        "startChar": 4,
+        "endLine": 21,
+        "endChar": 15
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "62d63b96_70015b2a",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "490825ac_8ed34426",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T23:25:26Z",
+      "side": 1,
+      "message": "Discussed with Anna, if this is waht the explore page gave you fine.",
+      "parentUuid": "62d63b96_70015b2a",
+      "range": {
+        "startLine": 24,
+        "startChar": 7,
+        "endLine": 26,
+        "endChar": 51
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0f2d765_27465e08",
@@ -60,6 +108,30 @@
       "writtenOn": "2025-02-26T22:34:21Z",
       "side": 1,
       "message": "Not necessary.",
+      "range": {
+        "startLine": 35,
+        "startChar": 5,
+        "endLine": 38,
+        "endChar": 0
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1d84e8b_ce24f9bc",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_slice_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T23:25:26Z",
+      "side": 1,
+      "message": "Discussed with Anna, if this is waht the explore page gave you fine.",
+      "parentUuid": "d0f2d765_27465e08",
       "range": {
         "startLine": 35,
         "startChar": 5,
@@ -116,6 +188,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "65d69fd5_2990c172",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T23:25:26Z",
+      "side": 1,
+      "message": "Discussed with Anna, if this is waht the explore page gave you fine.",
+      "parentUuid": "9c81a15a_f95d5764",
+      "range": {
+        "startLine": 21,
+        "startChar": 18,
+        "endLine": 28,
+        "endChar": 53
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ace3fdd3_a291aa89",
@@ -129,6 +225,30 @@
       "writtenOn": "2025-02-26T22:34:21Z",
       "side": 1,
       "message": "as bove.",
+      "range": {
+        "startLine": 39,
+        "startChar": 5,
+        "endLine": 43,
+        "endChar": 52
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc00dcca_4e9417e5",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2025-02-26T23:25:26Z",
+      "side": 1,
+      "message": "Discussed with Anna, if this is waht the explore page gave you fine.",
+      "parentUuid": "ace3fdd3_a291aa89",
       "range": {
         "startLine": 39,
         "startChar": 5,
