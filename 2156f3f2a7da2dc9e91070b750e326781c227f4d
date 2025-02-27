@@ -213,6 +213,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "80cb2018_53e6b438",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-27T20:42:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "037f8f23_655e2a78",
+      "range": {
+        "startLine": 16,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 26
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6693aa1e_78e61005",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-27T20:42:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "037f8f23_655e2a78",
+      "range": {
+        "startLine": 16,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 26
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c81a15a_f95d5764",
