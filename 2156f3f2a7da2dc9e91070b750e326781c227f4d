@@ -167,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "78f230ed_379e8ff0",
+        "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1952666
+      },
+      "writtenOn": "2025-02-27T18:46:43Z",
+      "side": 1,
+      "message": "This is a example file from Crystalball team to get multiple dimension from the output. The developer can add their own later.",
+      "parentUuid": "c7719f9c_38951ef7",
+      "range": {
+        "startLine": 16,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 26
+      },
+      "revId": "2156f3f2a7da2dc9e91070b750e326781c227f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9c81a15a_f95d5764",
         "filename": "linux-x86_64/perfetto/metrics-v2/total_runtime_per_thread_for_systemui_process.textproto",
         "patchSetId": 5
