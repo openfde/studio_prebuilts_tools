@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "841c72c8_21bb6289",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386032
+      },
+      "writtenOn": "2025-04-30T09:05:57Z",
+      "side": 1,
+      "message": "Actually AOSP is read only right now",
+      "revId": "97cb876db1866cecc8ee3a7d54e4351a74730ae1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
