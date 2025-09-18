@@ -61,7 +61,7 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": ["repository/io/grpc/protoc-gen-grpc-java/1.57.0/protoc-gen-grpc-java-1.57.0-osx-aarch_64.exe"],
         "//tools/base/bazel/platforms:macos-x86_64": ["repository/io/grpc/protoc-gen-grpc-java/1.57.0/protoc-gen-grpc-java-1.57.0-osx-x86_64.exe"],
         "@platforms//os:windows": ["repository/io/grpc/protoc-gen-grpc-java/1.57.0/protoc-gen-grpc-java-1.57.0-windows-x86_64.exe"],
-        "@platforms//os:linux": ["repository/io/grpc/protoc-gen-grpc-java/1.57.0/protoc-gen-grpc-java-1.57.0-linux-x86_64.exe"],
+        "@platforms//os:linux": ["repository/io/grpc/protoc-gen-grpc-java/1.57.0/protoc-gen-grpc-java-1.57.0-linux-aarch_64.exe"],
     }),
     visibility = ["//visibility:public"],
 )
@@ -72,7 +72,7 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": ["repository/io/grpc/protoc-gen-grpc-java/1.66.0/protoc-gen-grpc-java-1.66.0-osx-aarch_64.exe"],
         "//tools/base/bazel/platforms:macos-x86_64": ["repository/io/grpc/protoc-gen-grpc-java/1.66.0/protoc-gen-grpc-java-1.66.0-osx-x86_64.exe"],
         "@platforms//os:windows": ["repository/io/grpc/protoc-gen-grpc-java/1.66.0/protoc-gen-grpc-java-1.66.0-windows-x86_64.exe"],
-        "@platforms//os:linux": ["repository/io/grpc/protoc-gen-grpc-java/1.66.0/protoc-gen-grpc-java-1.66.0-linux-x86_64.exe"],
+        "@platforms//os:linux": ["repository/io/grpc/protoc-gen-grpc-java/1.66.0/protoc-gen-grpc-java-1.66.0-linux-aarch_64.exe"],
     }),
     visibility = ["//visibility:public"],
 )
@@ -135,7 +135,7 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": ["repository/com/google/protobuf/protoc/3.19.6/protoc-3.19.6-osx-aarch_64.exe"],
         "//tools/base/bazel/platforms:macos-x86_64": ["repository/com/google/protobuf/protoc/3.19.6/protoc-3.19.6-osx-x86_64.exe"],
         "@platforms//os:windows": ["repository/com/google/protobuf/protoc/3.19.6/protoc-3.19.6-windows-x86_64.exe"],
-        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.19.6/protoc-3.19.6-linux-x86_64.exe"],
+        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.19.6/protoc-3.19.6-linux-aarch_64.exe"],
     }),
     visibility = ["//visibility:public"],
 )
@@ -158,7 +158,7 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": ["repository/com/google/protobuf/protoc/3.22.3/protoc-3.22.3-osx-aarch_64.exe"],
         "//tools/base/bazel/platforms:macos-x86_64": ["repository/com/google/protobuf/protoc/3.22.3/protoc-3.22.3-osx-x86_64.exe"],
         "@platforms//os:windows": ["repository/com/google/protobuf/protoc/3.22.3/protoc-3.22.3-windows-x86_64.exe"],
-        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.22.3/protoc-3.22.3-linux-x86_64.exe"],
+        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.22.3/protoc-3.22.3-linux-aarch_64.exe"],
     }),
     visibility = ["//visibility:public"],
 )
@@ -187,7 +187,7 @@ filegroup(
         "//tools/base/bazel/platforms:macos-arm64": ["repository/com/google/protobuf/protoc/3.24.4/protoc-3.24.4-osx-aarch_64.exe"],
         "//tools/base/bazel/platforms:macos-x86_64": ["repository/com/google/protobuf/protoc/3.24.4/protoc-3.24.4-osx-x86_64.exe"],
         "@platforms//os:windows": ["repository/com/google/protobuf/protoc/3.24.4/protoc-3.24.4-windows-x86_64.exe"],
-        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.24.4/protoc-3.24.4-linux-x86_64.exe"],
+        "@platforms//os:linux": ["repository/com/google/protobuf/protoc/3.24.4/protoc-3.24.4-linux-aarch_64.exe"],
     }),
     visibility = ["//visibility:public"],
 )
@@ -446,11 +446,13 @@ filegroup(
     srcs = [
         "repository/org/bytedeco/ffmpeg-platform/6.0-1.5.9/ffmpeg-platform-6.0-1.5.9.jar",
         "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-linux-x86_64.jar",
+        "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-linux-arm64.jar",
         "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-macosx-arm64.jar",
         "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-macosx-x86_64.jar",
         "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-windows-x86_64.jar",
         "repository/org/bytedeco/javacpp-platform/1.5.9/javacpp-platform-1.5.9.jar",
         "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-linux-x86_64.jar",
+        "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-linux-arm64.jar",
         "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-macosx-arm64.jar",
         "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-macosx-x86_64.jar",
         "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-windows-x86_64.jar",
@@ -465,8 +467,8 @@ studio_data(
         "repository/org/bytedeco/javacpp-platform/1.5.9/javacpp-platform-1.5.9.jar",
     ],
     files_linux = [
-        "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-linux-x86_64.jar",
-        "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-linux-x86_64.jar",
+        "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-linux-arm64.jar",
+        "repository/org/bytedeco/javacpp/1.5.9/javacpp-1.5.9-linux-arm64.jar",
     ],
     files_mac = [
         "repository/org/bytedeco/ffmpeg/6.0-1.5.9/ffmpeg-6.0-1.5.9-macosx-x86_64.jar",
